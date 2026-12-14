@@ -86,6 +86,11 @@ body.sheet-open {
   pointer-events: none;
 }
 
+.loader-stage img[style*="broken"],
+.loader-stage img.is-broken {
+  opacity: 0;
+}
+
 .loader-stage {
   position: relative;
   width: 124px;
@@ -943,6 +948,20 @@ footer {
 @media (max-width: 768px) {
   body {
     padding-bottom: 76px;
+  }
+
+  .loader-stage {
+    width: 104px;
+    height: 104px;
+  }
+
+  .loader-stage img {
+    width: 84px;
+    height: 84px;
+  }
+
+  .loader-progress {
+    width: 128px;
   }
 
   .nav-wrap {

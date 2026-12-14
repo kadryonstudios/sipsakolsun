@@ -20,7 +20,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const preloader = document.createElement("div");
   preloader.className = "site-preloader";
   preloader.id = "sitePreloader";
-  preloader.style.transition = "opacity 0.25s ease, visibility 0.25s ease";
+  preloader.setAttribute("role", "status");
+  preloader.setAttribute("aria-label", "Sayfa yükleniyor");
   preloader.innerHTML = `
     <div class="loader-stage">
       <div class="loader-white-orbit"></div>
@@ -33,12 +34,44 @@ document.addEventListener("DOMContentLoaded", () => {
   document.body.prepend(preloader);
   document.body.classList.add("is-loading");
 
-  requestAnimationFrame(() => {
-    const bar = document.getElementById("loaderProgressBar");
-    if (bar) bar.style.width = "100%";
+  const startedAt = performance.now();
+  let imageReady = false;
+  const preloaderImage = preloader.querySelector(".loader-stage img");
+  const keyImages = Array.from(document.querySelectorAll("img[src][loading='eager'], img[fetchpriority='high']")).filter(img => img !== preloaderImage);
+  if (preloaderImage) {
+    keyImages.unshift(preloaderImage);
+  }
+
+  const waitForImage = (img) => new Promise(resolve => {
+    if (!img) {
+      resolve();
+      return;
+    }
+
+    img.addEventListener("error", () => {
+      img.classList.add("is-broken");
+      resolve();
+    }, { once: true });
+
+    if (typeof img.decode === "function") {
+      img.decode().then(resolve).catch(() => {
+        img.classList.add("is-broken");
+        resolve();
+      });
+      return;
+    }
+
+    if (img.complete) {
+      resolve();
+      return;
+    }
+
+    img.addEventListener("load", resolve, { once: true });
+    img.addEventListener("error", resolve, { once: true });
   });
 
-  setTimeout(() => {
+  const hidePreloader = () => {
+    if (preloader.classList.contains("hide")) return;
     preloader.classList.add("hide");
     document.body.classList.remove("is-loading");
     document.body.classList.add("site-ready");
@@ -47,8 +80,34 @@ document.addEventListener("DOMContentLoaded", () => {
       card.style.animationDelay = `${0.04 + i * 0.025}s`;
     });
 
-    setTimeout(() => preloader.remove(), 260);
-  }, 240);
+    setTimeout(() => preloader.remove(), 820);
+  };
+
+  const finishPreloader = () => {
+    const elapsed = performance.now() - startedAt;
+    const remaining = Math.max(0, 500 - elapsed);
+    setTimeout(hidePreloader, remaining);
+  };
+
+  requestAnimationFrame(() => {
+    const bar = document.getElementById("loaderProgressBar");
+    if (bar) bar.style.width = "100%";
+  });
+
+  Promise.all(Array.from(new Set(keyImages)).map(waitForImage)).then(() => {
+    imageReady = true;
+    finishPreloader();
+  });
+
+  setTimeout(() => {
+    if (!imageReady) finishPreloader();
+  }, 2200);
+
+  window.addEventListener("pageshow", () => {
+    if (!document.body.classList.contains("is-loading") && !document.body.classList.contains("site-ready")) {
+      finishPreloader();
+    }
+  }, { once: true });
 
   const headerEl = document.getElementById("site-header");
   if (headerEl) {
