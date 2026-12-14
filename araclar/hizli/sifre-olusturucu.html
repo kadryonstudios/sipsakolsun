@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Gelişmiş Şifre Oluşturucu — Kriptografik Parola & PIN Üretici | ŞipşakOlsun</title>
+  <meta name="description" content="Kriptografik rastgelelik (Web Crypto API) ile kırılması imkansız şifreler, akılda kalıcı parola cümleleri, PIN kodları ve API anahtarları oluşturun. Kayıt tutulmaz." />
+  <meta name="keywords" content="şifre oluşturucu, güçlü şifre üretici, rastgele parola oluşturma, güvenli şifre yapma, pin oluşturucu, parola güç testi" />
+  <meta name="author" content="ŞipşakOlsun" />
+  <meta name="publisher" content="ŞipşakOlsun" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="googlebot" content="index, follow" />
+  <link rel="canonical" href="https://sipsakolsun.com.tr/araclar/diger/sifre-olusturucu.html" />
+  <link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/diger/sifre-olusturucu.html" />
+
+  <meta name="theme-color" content="#d91a2a" />
+  <meta name="application-name" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-title" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="icon" type="image/jpeg" href="../../assets/img/logo.jpg" />
+  <link rel="apple-touch-icon" href="../../assets/img/logo.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ŞipşakOlsun" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://sipsakolsun.com.tr/araclar/diger/sifre-olusturucu.html" />
+  <meta property="og:title" content="Gelişmiş Şifre Oluşturucu — Kriptografik Parola Üretici | ŞipşakOlsun" />
+  <meta property="og:description" content="Kriptografik rastgelelik ile kırılması imkansız şifreler ve parola cümleleri üretin. Cihazınızdan dışarı veri çıkmaz." />
+  <meta property="og:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1080" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Gelişmiş Şifre Oluşturucu — ŞipşakOlsun" />
+  <meta name="twitter:description" content="Web Crypto API destekli güvenli şifre, parola cümlesi ve PIN oluşturucu." />
+  <meta name="twitter:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="../../assets/css/main.css" />
+
+  <style>
+    .tool-hero {
+      max-width: 1160px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 34px 24px 18px;
+    }
+
+    .breadcrumb-nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--fg-secondary);
+      margin-bottom: 14px;
+    }
+
+    .breadcrumb-nav a:hover {
+      color: var(--red);
+    }
+
+    .tool-header-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 36px 40px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .tool-header-card h1 {
+      font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.12;
+      margin-bottom: 10px;
+    }
+
+    .tool-header-card p {
+      font-size: 0.98rem;
+      color: var(--fg-secondary);
+      line-height: 1.6;
+      max-width: 660px;
+    }
+
+    .privacy-badge-pill {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(22, 163, 74, 0.08);
+      border: 0.5px solid rgba(22, 163, 74, 0.22);
+      color: #15803d;
+      padding: 10px 16px;
+      border-radius: 980px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .pass-showcase-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 30px 34px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+    }
+
+    .password-output-box {
+      background: var(--bg-page);
+      border: 1.5px solid rgba(29, 29, 31, 0.1);
+      border-radius: 18px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .password-display-text {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: clamp(1.1rem, 2.4vw, 1.55rem);
+      font-weight: 700;
+      color: var(--fg-primary);
+      word-break: break-all;
+      line-height: 1.35;
+      letter-spacing: 0.03em;
+      user-select: all;
+    }
+
+    .password-display-text .tok-num {
+      color: #0284c7;
+    }
+
+    .password-display-text .tok-sym {
+      color: var(--red);
+    }
+
+    .output-action-btns {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .icon-circle-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      border: 0.5px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--fg-primary);
+      font-size: 1.15rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.18s var(--ease-apple);
+    }
+
+    .icon-circle-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+      transform: rotate(35deg);
+    }
+
+    .copy-hero-btn {
+      background: var(--red);
+      color: #ffffff;
+      border: none;
+      border-radius: 13px;
+      padding: 12px 20px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s var(--ease-spring);
+    }
+
+    .copy-hero-btn:hover {
+      background: var(--red-hover);
+      transform: translateY(-1px);
+    }
+
+    .strength-meter-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .strength-bar-track {
+      width: 100%;
+      height: 8px;
+      background: var(--bg-page);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .strength-bar-fill {
+      height: 100%;
+      width: 85%;
+      background: #16a34a;
+      border-radius: 99px;
+      transition: width 0.3s ease, background 0.3s ease;
+    }
+
+    .strength-metrics-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.82rem;
+    }
+
+    .strength-label-badge {
+      font-weight: 700;
+      color: #15803d;
+    }
+
+    .entropy-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--fg-secondary);
+    }
+
+    .entropy-chip {
+      background: var(--bg-page);
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    .config-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .panel-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 28px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .mode-tab {
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 11px 10px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--fg-secondary);
+      cursor: pointer;
+      transition: all 0.18s var(--ease-apple);
+    }
+
+    .mode-tab:hover {
+      border-color: var(--red);
+      color: var(--fg-primary);
+    }
+
+    .mode-tab.active {
+      background: var(--red);
+      border-color: var(--red);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(217, 26, 42, 0.2);
+    }
+
+    .control-group {
+      margin-bottom: 20px;
+    }
+
+    .control-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .control-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      margin-bottom: 10px;
+    }
+
+    .control-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--red);
+      background: var(--red-tint);
+      padding: 3px 10px;
+      border-radius: 8px;
+    }
+
+    .apple-range {
+      width: 100%;
+      accent-color: var(--red);
+      cursor: pointer;
+    }
+
+    .preset-len-row {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .len-pill {
+      flex: 1;
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--fg-secondary);
+      cursor: pointer;
+    }
+
+    .len-pill:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .checkbox-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .toggle-tile {
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      user-select: none;
+      transition: border-color 0.18s ease;
+    }
+
+    .toggle-tile:hover {
+      border-color: var(--red);
+    }
+
+    .toggle-tile span {
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+    }
+
+    .toggle-tile small {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--fg-secondary);
+    }
+
+    .toggle-tile input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--red);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .apple-select {
+      width: 100%;
+      background: var(--bg-page);
+      border: 1px solid transparent;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 15px;
+      color: var(--fg-primary);
+      outline: none;
+    }
+
+    .apple-select:focus {
+      background: #ffffff;
+      border-color: var(--red);
+    }
+
+    .bulk-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .bulk-header h2 {
+      font-size: 1.02rem;
+      font-weight: 700;
+    }
+
+    .mini-pill-btn {
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-strong);
+      color: var(--fg-primary);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 980px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .mini-pill-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .bulk-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .bulk-item {
+      background: var(--bg-page);
+      border-radius: 11px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border: 0.5px solid var(--border-subtle);
+    }
+
+    .bulk-pass-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .bulk-copy-btn {
+      background: #ffffff;
+      border: 0.5px solid var(--border-strong);
+      color: var(--fg-primary);
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .bulk-copy-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .seo-info-card {
+      margin-top: 22px;
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 32px 36px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .seo-info-card h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .seo-info-card p {
+      font-size: 0.92rem;
+      color: var(--fg-secondary);
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .tool-header-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 26px 22px;
+      }
+
+      .config-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tool-hero {
+        padding: 20px 16px 12px;
+      }
+
+      .pass-showcase-card {
+        padding: 22px 18px;
+      }
+
+      .password-output-box {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .output-action-btns {
+        justify-content: flex-end;
+      }
+
+      .checkbox-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Gelişmiş Şifre Oluşturucu — ŞipşakOlsun",
+        "url": "https://sipsakolsun.com.tr/araclar/diger/sifre-olusturucu.html",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Web Browser",
+        "inLanguage": "tr-TR",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TRY"
+        },
+        "description": "Web Crypto API ile kriptografik olarak güvenli şifreler, akılda kalıcı parola cümleleri, PIN kodları ve API tokenları üreten ücretsiz tarayıcı aracı."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": "https://sipsakolsun.com.tr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Gelişmiş Şifre Oluşturucu",
+            "item": "https://sipsakolsun.com.tr/araclar/diger/sifre-olusturucu.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<div class="ambient-bg" aria-hidden="true"></div>
+
+<div class="site-shell">
+  <header id="site-header"></header>
+
+  <section class="tool-hero" aria-label="Araç Başlığı">
+    <nav class="breadcrumb-nav" aria-label="Gezinti Yolu">
+      <a href="../../index.html">Ana Sayfa</a>
+      <span>›</span>
+      <span>Diğer Araçlar</span>
+      <span>›</span>
+      <strong>Gelişmiş Şifre Oluşturucu</strong>
+    </nav>
+
+    <div class="tool-header-card">
+      <div>
+        <h1>Gelişmiş Şifre Oluşturucu</h1>
+        <p>
+          Tarayıcınızın kriptografik rastgelelik motoru (Web Crypto API) ile kırılması imkansız parolalar, akılda kalıcı Türkçe kelime cümleleri, PIN kodları ve geliştirici API anahtarları üretin.
+        </p>
+      </div>
+      <div class="privacy-badge-pill">
+        <span aria-hidden="true">🔒</span>
+        <span>Kayıt Tutulmaz & CSPRNG</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="pass-showcase-card" aria-label="Üretilen Şifre">
+      <div class="password-output-box">
+        <div class="password-display-text" id="mainPasswordDisplay">—</div>
+        <div class="output-action-btns">
+          <button type="button" class="icon-circle-btn" title="Yeni Şifre Üret" onclick="PasswordGenTool.generate()">↻</button>
+          <button type="button" class="copy-hero-btn" id="mainCopyBtn" onclick="PasswordGenTool.copyMain()">Kopyala</button>
+        </div>
+      </div>
+
+      <div class="strength-meter-wrap">
+        <div class="strength-bar-track">
+          <div class="strength-bar-fill" id="strengthBarFill"></div>
+        </div>
+        <div class="strength-metrics-row">
+          <span class="strength-label-badge" id="strengthLabelText">Çok Güçlü (Kırılması İmkansız)</span>
+          <div class="entropy-chips">
+            <span class="entropy-chip" id="entropyBitsChip">Entropi: 0 bit</span>
+            <span class="entropy-chip" id="crackTimeChip">Tahmini Kırılma: —</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="config-grid">
+      <section class="panel-card" aria-label="Şifre Özelleştirme">
+        <div class="mode-tabs" role="tablist">
+          <button type="button" class="mode-tab active" data-mode="random" onclick="PasswordGenTool.setMode('random', this)">🔐 Güçlü Şifre</button>
+          <button type="button" class="mode-tab" data-mode="passphrase" onclick="PasswordGenTool.setMode('passphrase', this)">🗣️ Parola Cümlesi</button>
+          <button type="button" class="mode-tab" data-mode="pin" onclick="PasswordGenTool.setMode('pin', this)">🔢 PIN / HEX</button>
+        </div>
+
+        <div id="panel-random" class="mode-panel">
+          <div class="control-group">
+            <div class="control-label">
+              <span>Şifre Uzunluğu</span>
+              <span class="control-val" id="lenValLabel">18 karakter</span>
+            </div>
+            <input type="range" id="passLengthSlider" class="apple-range" min="6" max="64" value="18" oninput="PasswordGenTool.onLengthChange(this.value)" />
+            <div class="preset-len-row">
+              <button type="button" class="len-pill" onclick="PasswordGenTool.setPresetLength(12)">12</button>
+              <button type="button" class="len-pill" onclick="PasswordGenTool.setPresetLength(16)">16</button>
+              <button type="button" class="len-pill" onclick="PasswordGenTool.setPresetLength(20)">20</button>
+              <button type="button" class="len-pill" onclick="PasswordGenTool.setPresetLength(32)">32</button>
+              <button type="button" class="len-pill" onclick="PasswordGenTool.setPresetLength(48)">48</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">
+              <span>Karakter Kümeleri</span>
+            </div>
+            <div class="checkbox-grid">
+              <label class="toggle-tile">
+                <div>
+                  <span>Büyük Harfler</span>
+                  <small>A-Z</small>
+                </div>
+                <input type="checkbox" id="chkUpper" checked onchange="PasswordGenTool.ensureOneChecked(this)" />
+              </label>
+
+              <label class="toggle-tile">
+                <div>
+                  <span>Küçük Harfler</span>
+                  <small>a-z</small>
+                </div>
+                <input type="checkbox" id="chkLower" checked onchange="PasswordGenTool.ensureOneChecked(this)" />
+              </label>
+
+              <label class="toggle-tile">
+                <div>
+                  <span>Rakamlar</span>
+                  <small>0-9</small>
+                </div>
+                <input type="checkbox" id="chkNumbers" checked onchange="PasswordGenTool.ensureOneChecked(this)" />
+              </label>
+
+              <label class="toggle-tile">
+                <div>
+                  <span>Özel Semboller</span>
+                  <small>!@#$%^&*_-+=?</small>
+                </div>
+                <input type="checkbox" id="chkSymbols" checked onchange="PasswordGenTool.ensureOneChecked(this)" />
+              </label>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label class="toggle-tile">
+              <div>
+                <span>Benzer Karakterleri Hariç Tut</span>
+                <small>0, O, o, 1, l, I karakterlerini kullanma</small>
+              </div>
+              <input type="checkbox" id="chkNoAmbiguous" onchange="PasswordGenTool.generate()" />
+            </label>
+          </div>
+        </div>
+
+        <div id="panel-passphrase" class="mode-panel" style="display: none;">
+          <div class="control-group">
+            <div class="control-label">
+              <span>Kelime Sayısı</span>
+              <span class="control-val" id="wordCountLabel">4 kelime</span>
+            </div>
+            <input type="range" id="wordCountSlider" class="apple-range" min="3" max="8" value="4" oninput="PasswordGenTool.onWordCountChange(this.value)" />
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="wordSeparator">Kelime Ayracı</label>
+            <select id="wordSeparator" class="apple-select" onchange="PasswordGenTool.generate()">
+              <option value="-">Tire (-)</option>
+              <option value=".">Nokta (.)</option>
+              <option value="_">Alt Çizgi (_)</option>
+              <option value="#">Diyez (#)</option>
+              <option value=" ">Boşluk</option>
+            </select>
+          </div>
+
+          <div class="checkbox-grid">
+            <label class="toggle-tile">
+              <div>
+                <span>Baş Harfleri Büyüt</span>
+                <small>Kaya-Bulut-Deniz</small>
+              </div>
+              <input type="checkbox" id="chkCapitalizeWords" checked onchange="PasswordGenTool.generate()" />
+            </label>
+
+            <label class="toggle-tile">
+              <div>
+                <span>Sonuna Rakam Ekle</span>
+                <small>Örn: -47</small>
+              </div>
+              <input type="checkbox" id="chkIncludeWordNum" checked onchange="PasswordGenTool.generate()" />
+            </label>
+          </div>
+        </div>
+
+        <div id="panel-pin" class="mode-panel" style="display: none;">
+          <div class="control-group">
+            <label class="control-label" for="tokenSubType">Kod Türü</label>
+            <select id="tokenSubType" class="apple-select" onchange="PasswordGenTool.onTokenTypeChange()">
+              <option value="pin">Sayısal PIN Kodu (0-9)</option>
+              <option value="hex">Kriptografik HEX Anahtarı (0-9, a-f)</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">
+              <span>Uzunluk</span>
+              <span class="control-val" id="pinLenLabel">6 hane</span>
+            </div>
+            <input type="range" id="pinLenSlider" class="apple-range" min="4" max="64" value="6" oninput="PasswordGenTool.onPinLenChange(this.value)" />
+          </div>
+        </div>
+      </section>
+
+      <aside class="panel-card" aria-label="Toplu Şifre Üretimi">
+        <div class="bulk-header">
+          <h2>Alternatif 8 Şifre</h2>
+          <div style="display: flex; gap: 6px;">
+            <button type="button" class="mini-pill-btn" onclick="PasswordGenTool.generate()">Yenile</button>
+            <button type="button" class="mini-pill-btn" id="copyAllBulkBtn" onclick="PasswordGenTool.copyAllBulk()">Tümünü Kopyala</button>
+          </div>
+        </div>
+
+        <div class="bulk-list" id="bulkPasswordList"></div>
+      </aside>
+    </div>
+
+    <article class="seo-info-card">
+      <h2>Neden Kriptografik Şifre Oluşturucu Kullanmalısınız?</h2>
+      <p>
+        İnsan zihniyle oluşturulan şifrelerde genellikle doğum yılları, klavye dizilimleri veya tahmin edilebilir kelimeler yer alır. ŞipşakOlsun Şifre Oluşturucu ise tarayıcınızın yerleşik <strong>Web Crypto API (`crypto.getRandomValues`)</strong> donanım entropisini kullanarak tamamen öngörülemez karakter dizileri oluşturur.
+      </p>
+      <p>
+        Üretilen hiçbir şifre internet üzerinden herhangi bir sunucuya gönderilmez, veritabanına kaydedilmez ve tarayıcı geçmişinde saklanmaz; sekme kapatıldığı anda bellekten tamamen silinir.
+      </p>
+    </article>
+  </main>
+
+  <footer id="site-footer"></footer>
+</div>
+
+<script src="../../assets/js/app.js"></script>
+<script src="../../assets/js/tools/sifre-olusturucu.js"></script>
+</body>
+</html>

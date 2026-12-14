@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- TEMEL SEO META ETİKETLERİ -->
+  <title>Hakkımızda — ŞipşakOlsun | İstemci Taraflı Güvenli Dosya & PDF Araçları</title>
+  <meta name="description" content="ŞipşakOlsun nedir? Dosyalarınızı hiçbir uzak sunucuya yüklemeden doğrudan kendi tarayıcınızda işleyen, ÖSYM ve e-Devlet standartlarına uyumlu ücretsiz PDF ve görsel araçları platformu." />
+  <meta name="keywords" content="şipşakolsun hakkında, istemci taraflı pdf araçları, güvenli fotoğraf küçültme, sunucusuz dosya dönüştürücü, ösym fotoğraf hazırlama, kimlik pdf birleştirme" />
+  <meta name="author" content="ŞipşakOlsun" />
+  <meta name="publisher" content="ŞipşakOlsun" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow" />
+  <link rel="canonical" href="https://sipsakolsun.com.tr/hakkimizda.html" />
+  <link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/hakkimizda.html" />
+
+  <!-- PWA & MOBİL UYGULAMA AYARLARI -->
+  <meta name="theme-color" content="#d91a2a" />
+  <meta name="application-name" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-title" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/jpeg" href="assets/img/logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/img/logo.jpg" />
+
+  <!-- OPEN GRAPH (WHATSAPP, FACEBOOK, LINKEDIN PAYLAŞIM KARTI) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ŞipşakOlsun" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://sipsakolsun.com.tr/hakkimizda.html" />
+  <meta property="og:title" content="Hakkımızda — ŞipşakOlsun | Sıfır Yükleme, Tam Gizlilik" />
+  <meta property="og:description" content="Kişisel belgelerinizi ve fotoğraflarınızı sunucuya göndermeden doğrudan kendi cihazınızda işleyen yeni nesil web araçları platformu." />
+  <meta property="og:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1080" />
+  <meta property="og:image:alt" content="ŞipşakOlsun Hakkımızda" />
+
+  <!-- TWITTER / X KARTLARI -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://sipsakolsun.com.tr/hakkimizda.html" />
+  <meta name="twitter:title" content="Hakkımızda — ŞipşakOlsun" />
+  <meta name="twitter:description" content="Dosyalarınız sunucuya yüklenmeden kendi tarayıcınızda işlenir. Hızlı, ücretsiz ve filigransız." />
+  <meta name="twitter:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+
+  <!-- PERFORMANS & FONT PRECONNECT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="assets/css/main.css" />
+
+  <style>
+    .about-hero {
+      max-width: 1160px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 38px 24px 20px;
+    }
+
+    .about-hero-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 46px 44px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-hero-card h1 {
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .about-hero-card p {
+      font-size: 1.05rem;
+      color: var(--fg-secondary);
+      line-height: 1.65;
+    }
+
+    .stat-cluster {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .stat-box {
+      background: var(--bg-page);
+      border-radius: var(--radius-lg);
+      padding: 22px 18px;
+      border: 0.5px solid var(--border-subtle);
+    }
+
+    .stat-num {
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--red);
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--fg-secondary);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 12px;
+    }
+
+    .about-tile {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .about-tile.full-span {
+      grid-column: 1 / -1;
+    }
+
+    .tile-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--red);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+
+    .about-tile h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .about-tile p {
+      font-size: 0.95rem;
+      color: var(--fg-secondary);
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    .about-tile p:last-child {
+      margin-bottom: 0;
+    }
+
+    .principle-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .principle-item {
+      background: var(--bg-page);
+      padding: 20px;
+      border-radius: 14px;
+    }
+
+    .principle-item strong {
+      display: block;
+      font-size: 0.96rem;
+      margin-bottom: 6px;
+      color: var(--fg-primary);
+    }
+
+    .principle-item span {
+      font-size: 0.86rem;
+      color: var(--fg-secondary);
+      line-height: 1.5;
+    }
+
+    .cta-banner {
+      margin-top: 24px;
+      background: linear-gradient(135deg, #d91a2a 0%, #a8101d 100%);
+      color: #ffffff;
+      border-radius: var(--radius-xl);
+      padding: 36px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      box-shadow: 0 18px 40px rgba(217, 26, 42, 0.22);
+    }
+
+    .cta-banner h2 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .cta-banner p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    .cta-white-btn {
+      background: #ffffff;
+      color: var(--red);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 13px 26px;
+      border-radius: 980px;
+      transition: transform 0.2s var(--ease-spring), box-shadow 0.2s ease;
+    }
+
+    .cta-white-btn:hover {
+      transform: scale(1.04);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    }
+
+    @media (max-width: 900px) {
+      .about-hero-card,
+      .about-grid,
+      .principle-list {
+        grid-template-columns: 1fr;
+      }
+
+      .about-hero {
+        padding: 20px 16px 12px;
+      }
+
+      .about-hero-card {
+        padding: 26px 20px;
+      }
+
+      .about-tile {
+        padding: 24px 20px;
+      }
+
+      .cta-banner {
+        padding: 28px 22px;
+      }
+    }
+  </style>
+
+  <!-- SCHEMA.ORG YAPISAL VERİLER (ABOUTPAGE + ORGANIZATION + BREADCRUMB) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://sipsakolsun.com.tr/hakkimizda.html#webpage",
+        "url": "https://sipsakolsun.com.tr/hakkimizda.html",
+        "name": "Hakkımızda — ŞipşakOlsun",
+        "description": "ŞipşakOlsun, dosyalarınızı sunucuya yüklemeden kendi tarayıcınızda işleyen gizlilik odaklı çevrimiçi araçlar platformudur.",
+        "inLanguage": "tr-TR",
+        "isPartOf": {
+          "@id": "https://sipsakolsun.com.tr/#website"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://sipsakolsun.com.tr/#organization",
+        "name": "ŞipşakOlsun",
+        "url": "https://sipsakolsun.com.tr/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sipsakolsun.com.tr/assets/img/logo.jpg",
+          "width": 512,
+          "height": 512
+        },
+        "description": "İstemci taraflı (client-side) çalışan ücretsiz PDF, fotoğraf KB küçültme ve hızlı belge araçları platformu."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": "https://sipsakolsun.com.tr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Hakkımızda",
+            "item": "https://sipsakolsun.com.tr/hakkimizda.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<div class="ambient-bg" aria-hidden="true"></div>
+
+<div class="site-shell">
+  <header id="site-header"></header>
+
+  <section class="about-hero" aria-label="Hakkımızda Giriş">
+    <div class="about-hero-card">
+      <div>
+        <div class="apple-kicker">
+          <span class="apple-kicker-dot" aria-hidden="true"></span>
+          <span>ŞİPŞAKOLSUN HAKKINDA</span>
+        </div>
+        <h1>Kişisel verilerini sunucuya emanet etmek zorunda değilsin.</h1>
+        <p>
+          ŞipşakOlsun; günlük hayatta, sınav başvurularında ve resmi kurum işlemlerinde ihtiyaç duyulan PDF, fotoğraf ve belge araçlarını <strong>%100 tarayıcı içi (client-side)</strong> mimariyle sunmak amacıyla geliştirilmiş yeni nesil bir web platformudur.
+        </p>
+      </div>
+
+      <div class="stat-cluster" aria-label="Platform İstatistikleri">
+        <div class="stat-box">
+          <div class="stat-num">0 Bayt</div>
+          <div class="stat-label">Sunucuya Yüklenen Dosya</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">%100</div>
+          <div class="stat-label">Cihaz İçi İşlem Gizliliği</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">9+ Araç</div>
+          <div class="stat-label">Tek Çatı Altında Hızlı Çözüm</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">Sınırsız</div>
+          <div class="stat-label">Ücretsiz & Filigransız Çıktı</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="about-grid">
+      <article class="about-tile">
+        <span class="tile-tag">Neden Kuruldu?</span>
+        <h2>Klasik araç sitelerinin gizlilik sorununa çözüm</h2>
+        <p>
+          İnternetteki pek çok ücretsiz PDF birleştirme veya fotoğraf küçültme sitesi, seçtiğiniz kimlik fotokopisini, ehliyetinizi veya vesikalık fotoğrafınızı önce kendi uzak sunucularına yükler. Bu durum hem kişisel verileriniz açısından ciddi güvenlik riski oluşturur hem de dosya boyutuna göre bekleme süresi yaratır.
+        </p>
+        <p>
+          ŞipşakOlsun bu yaklaşımı tamamen tersine çevirir: Modern web teknolojilerini (HTML5 Canvas, WebAssembly ve Web Crypto API) kullanarak tüm işlemleri doğrudan telefonunuzun veya bilgisayarınızın kendi işlemcisinde gerçekleştirir.
+        </p>
+      </article>
+
+      <article class="about-tile">
+        <span class="tile-tag">Türkiye Standartlarına Odaklı</span>
+        <h2>Gerçek ihtiyaçlara göre tasarlanan araçlar</h2>
+        <p>
+          ÖSYM, KPSS, YKS, e-Devlet, KYK ve banka başvurularında karşılaşılan "fotoğraf 250 KB'dan küçük olsun" veya "önlü arkalı kimlik tek sayfa A4 PDF olsun" gibi teknik şartlar herkes için zaman kaybına dönüşebiliyor.
+        </p>
+        <p>
+          Platformumuzdaki her araç, karmaşık tasarım programlarına veya telefonunuza ekstra uygulama indirmenize gerek kalmadan tek tıkla bu standartlara uygun çıktı üretmeniz için özel olarak kurgulandı.
+        </p>
+      </article>
+
+      <article class="about-tile full-span">
+        <span class="tile-tag">Temel İlkelerimiz</span>
+        <h2>ŞipşakOlsun'u farklı kılan üç temel prensip</h2>
+        <ul class="principle-list">
+          <li class="principle-item">
+            <strong>1. Sıfır Veri Transferi</strong>
+            <span>Dosyalarınız internet üzerinden hiçbir sunucuya gönderilmez. Tarayıcı sekmesini kapattığınız anda bellek otomatik olarak temizlenir.</span>
+          </li>
+          <li class="principle-item">
+            <strong>2. Üyelik ve Filigran Yok</strong>
+            <span>E-posta adresi bırakmadan, hesap açmadan ve indirilen PDF ya da görsellerin köşesinde reklam filigranı görmeden çalışırsınız.</span>
+          </li>
+          <li class="principle-item">
+            <strong>3. Mobil Öncelikli Hız</strong>
+            <span>Hem masaüstü tarayıcılarda hem de akıllı telefonlarda uygulama akıcılığında çalışır; internet bağlantınız yavaşlasa bile işlem hızı düşmez.</span>
+          </li>
+        </ul>
+      </article>
+    </div>
+
+    <section class="cta-banner" aria-label="Araçlara Geçiş">
+      <div>
+        <h2>İşlemlerini bekletmeden hemen hallet.</h2>
+        <p>Tüm PDF, görsel ve belge araçlarına ana sayfadan tek dokunuşla ulaşabilirsin.</p>
+      </div>
+      <a href="index.html" class="cta-white-btn" title="ŞipşakOlsun Tüm Araçlar Ana Sayfası">Araçları Keşfet ›</a>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

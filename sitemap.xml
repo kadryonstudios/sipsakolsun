@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Ana Sayfa -->
+  <url>
+    <loc>https://sipsakolsun.com.tr/</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sipsakolsun.com.tr/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
+      <image:title>ŞipşakOlsun — Ücretsiz Çevrimiçi Dosya, PDF, Görsel ve Finans Araçları</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo.jpg</image:loc>
+      <image:title>ŞipşakOlsun Marka Logosu</image:title>
+    </image:image>
+  </url>
+
+  <!-- PDF & Belge Araçları -->
+  <url>
+    <loc>https://sipsakolsun.com.tr/araclar/pdf/kimlik-pdf.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/pdf/kimlik-pdf.html" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
+      <image:title>Önlü-Arkalı Kimlik → Tek PDF Birleştirici (A4) — ŞipşakOlsun</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://sipsakolsun.com.tr/araclar/pdf/pdf-birlestir.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/pdf/pdf-birlestir.html" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
+      <image:title>PDF Birleştirici — Çoklu PDF Dosyalarını Tek PDF Yapma — ŞipşakOlsun</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://sipsakolsun.com.tr/araclar/pdf/pdf-bol.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/pdf/pdf-bol.html" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
+      <image:title>PDF Sayfa Bölücü &amp; Ayırıcı — PDF Sayfa Çıkarma — ŞipşakOlsun</image:title>
+    </image:image>
+  </url>
+
+  <!-- Görsel Araçları -->
+  <url>
+    <loc>https://sipsakolsun.com.tr/araclar/gorsel/sikistirici.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/gorsel/sikistirici.html" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
+      <image:title>Görsel Sıkıştırıcı &amp; KB Küçültücü — ŞipşakOlsun</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://sipsakolsun.com.tr/araclar/gorsel/format-donusturucu.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/gorsel/format-donusturucu.html" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
+      <image:title>Görsel Format Dönüştürücü (WebP, PNG, JPG, HEIC, ICO, BMP, SVG, PDF) — ŞipşakOlsun</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://sipsakolsun.com.tr/araclar/gorsel/boyutlandirici.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/gorsel/boyutlandirici.html" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
+      <image:title>Fotoğraf Boyutlandırıcı &amp; Vesikalık Ölçekleyici — ŞipşakOlsun</image:title>
+    </image:image>
+  </url>
+
+  <!-- Finans & Hesaplama Araçları -->
+  <url>
+    <loc>https://sipsakolsun.com.tr/araclar/finans/iban-dogrulama.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/finans/iban-dogrulama.html" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
+      <image:title>IBAN Doğrulayıcı &amp; Banka Bulucu — ŞipşakOlsun</image:title>
+    </image:image>
+  </url>
+
+  <!-- Güvenlik & Yardımcı Araçlar -->
+  <url>
+    <loc>https://sipsakolsun.com.tr/araclar/diger/qr-olusturucu.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/diger/qr-olusturucu.html" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
+      <image:title>Anında Logolu QR Kod Oluşturucu — ŞipşakOlsun</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://sipsakolsun.com.tr/araclar/diger/sifre-olusturucu.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/diger/sifre-olusturucu.html" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
+      <image:title>Gelişmiş Şifre Oluşturucu — Kriptografik Parola &amp; PIN Üretici — ŞipşakOlsun</image:title>
+    </image:image>
+  </url>
+
+</urlset>

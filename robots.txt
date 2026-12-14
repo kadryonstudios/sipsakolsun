@@ -1,0 +1,105 @@
+# ==============================================================================
+# ŞipşakOlsun — Gelişmiş Arama Motoru ve Bot Yönetim Dosyası (robots.txt)
+# Alan Adı: https://sipsakolsun.com.tr
+# ==============================================================================
+
+# 1. Genel Arama Motorları (Tüm Araçlara ve Render Dosyalarına Tam İzin)
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /araclar/
+Allow: /assets/css/
+Allow: /assets/img/
+
+# Dahili uygulama betikleri ve ham veri klasörlerinin doğrudan indekslenmesini önle
+Disallow: /assets/js/tools/
+Disallow: /assets/data/
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /.vscode/
+
+# Sosyal medya ve reklam izleme parametrelerinden doğan kopya URL'leri engelle
+Disallow: /*?utm_
+Disallow: /*?fbclid=
+Disallow: /*?gclid=
+Disallow: /*?ref=
+Disallow: /*?source=
+
+# 2. Google Arama & Görsel Botları (Tam Erişim ve Hızlı Tarama)
+User-agent: Googlebot
+Allow: /
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/img/
+
+User-agent: Googlebot-Image
+Allow: /assets/img/logo.jpg
+Allow: /assets/img/logo2.jpg
+Allow: /assets/img/
+
+# 3. Bing, Yandex ve DuckDuckGo Botları
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Yandex
+Allow: /
+Clean-param: utm_source&utm_medium&utm_campaign&fbclid&gclid /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# 4. Yapay Zeka Arama Motorları (Kullanıcı Aramalarında Önerilmeye İzin Ver)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# 5. İzinsiz Yapay Zeka Veri Kazıyıcıları (Model Eğitim Botlarını Engelle)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+# 6. Agresif Üçüncü Parti Ticari SEO Scraper Botları
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+# 7. Site Haritası ve Kanonik Host Bildirimi
+Host: https://sipsakolsun.com.tr
+Sitemap: https://sipsakolsun.com.tr/sitemap.xml

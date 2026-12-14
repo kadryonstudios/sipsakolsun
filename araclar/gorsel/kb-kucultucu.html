@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Fotoğraf KB Küçültücü — Resim Boyutu Küçültme (50 KB, 100 KB, 200 KB) | ŞipşakOlsun</title>
+  <meta name="description" content="Fotoğraf ve resimlerin dosya boyutunu (KB/MB) kalite kaybını en aza indirerek 50 KB, 100 KB, 200 KB veya istediğiniz özel boyuta düşürün. Sunucuya yüklemeden cihazınızda çalışır." />
+  <meta name="keywords" content="fotoğraf kb küçültme, resim boyutu küçültme, fotoğrafı 100 kb yapma, resim sıkıştırma, ösym fotoğraf küçültme, e-devlet fotoğraf boyutu küçültme" />
+  <meta name="author" content="ŞipşakOlsun" />
+  <meta name="publisher" content="ŞipşakOlsun" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="googlebot" content="index, follow" />
+  <link rel="canonical" href="https://sipsakolsun.com.tr/araclar/gorsel/kb-kucultucu.html" />
+  <link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/gorsel/kb-kucultucu.html" />
+
+  <meta name="theme-color" content="#d91a2a" />
+  <meta name="application-name" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-title" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="icon" type="image/jpeg" href="../../assets/img/logo.jpg" />
+  <link rel="apple-touch-icon" href="../../assets/img/logo.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ŞipşakOlsun" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://sipsakolsun.com.tr/araclar/gorsel/kb-kucultucu.html" />
+  <meta property="og:title" content="Fotoğraf KB Küçültücü — ŞipşakOlsun" />
+  <meta property="og:description" content="Resimlerinizi 50 KB, 100 KB veya 200 KB sınırının altına tarayıcınızda saniyeler içinde indirin." />
+  <meta property="og:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1080" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fotoğraf KB Küçültücü — ŞipşakOlsun" />
+  <meta name="twitter:description" content="Sunucuya yüklemeden fotoğraf dosya boyutunu istediğiniz KB değerine düşürün." />
+  <meta name="twitter:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="../../assets/css/main.css" />
+
+  <style>
+    .tool-hero {
+      max-width: 1160px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 34px 24px 18px;
+    }
+
+    .breadcrumb-nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--fg-secondary);
+      margin-bottom: 14px;
+    }
+
+    .breadcrumb-nav a:hover {
+      color: var(--red);
+    }
+
+    .tool-header-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 36px 40px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .tool-header-card h1 {
+      font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.12;
+      margin-bottom: 10px;
+    }
+
+    .tool-header-card p {
+      font-size: 0.98rem;
+      color: var(--fg-secondary);
+      line-height: 1.6;
+      max-width: 640px;
+    }
+
+    .privacy-badge-pill {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(22, 163, 74, 0.08);
+      border: 0.5px solid rgba(22, 163, 74, 0.22);
+      color: #15803d;
+      padding: 10px 16px;
+      border-radius: 980px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .control-panel {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 28px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 76px;
+    }
+
+    .panel-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin-bottom: 16px;
+    }
+
+    .mode-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--bg-page);
+      padding: 4px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .mode-btn {
+      border: none;
+      background: transparent;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--fg-secondary);
+      padding: 9px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.2s var(--ease-apple);
+    }
+
+    .mode-btn.active {
+      background: #ffffff;
+      color: var(--fg-primary);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .control-group {
+      margin-bottom: 18px;
+    }
+
+    .control-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      margin-bottom: 8px;
+    }
+
+    .control-value {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--red);
+      font-weight: 600;
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .preset-chip {
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 9px 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .preset-chip:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .preset-chip.active {
+      background: var(--red);
+      border-color: var(--red);
+      color: #ffffff;
+    }
+
+    .apple-num-input,
+    .apple-select-sm {
+      width: 100%;
+      background: var(--bg-page);
+      border: 1px solid transparent;
+      border-radius: 11px;
+      padding: 11px 14px;
+      font-family: inherit;
+      font-size: 16px;
+      color: var(--fg-primary);
+      outline: none;
+      transition: all 0.2s ease;
+    }
+
+    .apple-num-input:focus,
+    .apple-select-sm:focus {
+      background: #ffffff;
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px var(--red-tint);
+    }
+
+    .apple-range {
+      width: 100%;
+      accent-color: var(--red);
+      cursor: pointer;
+    }
+
+    .primary-action-btn {
+      width: 100%;
+      background: var(--red);
+      color: #ffffff;
+      border: none;
+      border-radius: 13px;
+      padding: 14px 20px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s var(--ease-spring), box-shadow 0.2s ease;
+    }
+
+    .primary-action-btn:hover:not(:disabled) {
+      background: var(--red-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(217, 26, 42, 0.24);
+    }
+
+    .primary-action-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .secondary-action-btn {
+      width: 100%;
+      margin-top: 10px;
+      background: var(--bg-page);
+      color: var(--fg-primary);
+      border: 0.5px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 12px 18px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .secondary-action-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .drop-area-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 28px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dropzone {
+      border: 1.5px dashed rgba(29, 29, 31, 0.18);
+      background: var(--bg-page);
+      border-radius: var(--radius-lg);
+      padding: 44px 24px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.25s var(--ease-apple);
+    }
+
+    .dropzone:hover,
+    .dropzone.drag-over {
+      border-color: var(--red);
+      background: var(--red-tint);
+    }
+
+    .dropzone-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      background: #ffffff;
+      color: var(--red);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dropzone h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .dropzone p {
+      font-size: 0.88rem;
+      color: var(--fg-secondary);
+      margin-bottom: 16px;
+    }
+
+    .select-files-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--fg-primary);
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: 980px;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .results-toolbar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+      padding-bottom: 14px;
+      border-bottom: 0.5px solid var(--border-subtle);
+    }
+
+    .results-summary {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .mini-pill-btn {
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-strong);
+      color: var(--fg-primary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 980px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .mini-pill-btn.red {
+      background: var(--red);
+      border-color: var(--red);
+      color: #ffffff;
+    }
+
+    .mini-pill-btn:hover {
+      opacity: 0.88;
+    }
+
+    .file-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .file-item-card {
+      background: var(--bg-page);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      border: 0.5px solid var(--border-subtle);
+    }
+
+    .file-item-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .file-thumb {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      object-fit: cover;
+      background: #ffffff;
+      flex-shrink: 0;
+      border: 0.5px solid var(--border-subtle);
+    }
+
+    .file-meta {
+      min-width: 0;
+    }
+
+    .file-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 4px;
+    }
+
+    .file-stats {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--fg-secondary);
+    }
+
+    .saving-tag {
+      background: rgba(22, 163, 74, 0.12);
+      color: #15803d;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .file-item-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .dl-btn {
+      background: #ffffff;
+      border: 0.5px solid var(--border-strong);
+      color: var(--fg-primary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.18s ease;
+    }
+
+    .dl-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .remove-btn {
+      background: transparent;
+      border: none;
+      color: var(--fg-tertiary);
+      font-size: 1.1rem;
+      cursor: pointer;
+      padding: 6px 8px;
+      border-radius: 8px;
+    }
+
+    .remove-btn:hover {
+      color: var(--red);
+      background: var(--red-tint);
+    }
+
+    .seo-info-card {
+      margin-top: 22px;
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 32px 36px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .seo-info-card h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .seo-info-card p {
+      font-size: 0.92rem;
+      color: var(--fg-secondary);
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .tool-header-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 26px 22px;
+      }
+
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .control-panel {
+        position: static;
+      }
+
+      .tool-hero {
+        padding: 20px 16px 12px;
+      }
+
+      .file-item-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .file-item-actions {
+        width: 100%;
+        justify-content: flex-end;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Fotoğraf KB Küçültücü — ŞipşakOlsun",
+        "url": "https://sipsakolsun.com.tr/araclar/gorsel/kb-kucultucu.html",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web Browser",
+        "inLanguage": "tr-TR",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TRY"
+        },
+        "description": "Fotoğraf ve resimlerin dosya boyutunu (KB/MB) kalite kaybını en aza indirerek istediğiniz KB sınırının altına düşüren ücretsiz tarayıcı aracı."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": "https://sipsakolsun.com.tr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fotoğraf KB Küçültücü",
+            "item": "https://sipsakolsun.com.tr/araclar/gorsel/kb-kucultucu.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<div class="ambient-bg" aria-hidden="true"></div>
+
+<div class="site-shell">
+  <header id="site-header"></header>
+
+  <section class="tool-hero" aria-label="Araç Başlığı">
+    <nav class="breadcrumb-nav" aria-label="Gezinti Yolu">
+      <a href="../../index.html">Ana Sayfa</a>
+      <span>›</span>
+      <span>Görsel Araçları</span>
+      <span>›</span>
+      <strong>Fotoğraf KB Küçültücü</strong>
+    </nav>
+
+    <div class="tool-header-card">
+      <div>
+        <h1>Fotoğraf KB Küçültücü</h1>
+        <p>
+          Resimlerinizi ÖSYM, e-Devlet, üniversite kayıt ve resmi başvuru sistemlerinin istediği 50 KB, 100 KB veya 200 KB sınırının altına netliğini koruyarak indirin.
+        </p>
+      </div>
+      <div class="privacy-badge-pill">
+        <span aria-hidden="true">🔒</span>
+        <span>%100 Cihaz İçi İşlem</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="workspace-grid">
+      <aside class="control-panel" aria-label="Sıkıştırma Ayarları">
+        <h2 class="panel-title">Sıkıştırma Ayarları</h2>
+
+        <div class="mode-switch" role="tablist">
+          <button type="button" class="mode-btn active" id="modeTargetBtn" onclick="KbReducerTool.setMode('target')">Hedef KB Seç</button>
+          <button type="button" class="mode-btn" id="modeQualityBtn" onclick="KbReducerTool.setMode('quality')">Kalite Yüzdesi</button>
+        </div>
+
+        <div id="targetModeControls">
+          <div class="control-group">
+            <div class="control-label">
+              <span>Hedef Maksimum Boyut</span>
+              <span class="control-value" id="targetKbBadge">100 KB</span>
+            </div>
+
+            <div class="preset-grid">
+              <button type="button" class="preset-chip" data-kb="30" onclick="KbReducerTool.setPresetKb(30, this)">30 KB</button>
+              <button type="button" class="preset-chip" data-kb="50" onclick="KbReducerTool.setPresetKb(50, this)">50 KB</button>
+              <button type="button" class="preset-chip active" data-kb="100" onclick="KbReducerTool.setPresetKb(100, this)">100 KB</button>
+              <button type="button" class="preset-chip" data-kb="200" onclick="KbReducerTool.setPresetKb(200, this)">200 KB</button>
+              <button type="button" class="preset-chip" data-kb="500" onclick="KbReducerTool.setPresetKb(500, this)">500 KB</button>
+              <button type="button" class="preset-chip" data-kb="1024" onclick="KbReducerTool.setPresetKb(1024, this)">1 MB</button>
+            </div>
+
+            <input type="number" id="customTargetKb" class="apple-num-input" min="10" max="20480" value="100" placeholder="Özel KB değeri girin" oninput="KbReducerTool.onCustomKbInput(this.value)" />
+          </div>
+        </div>
+
+        <div id="qualityModeControls" style="display: none;">
+          <div class="control-group">
+            <div class="control-label">
+              <span>Görüntü Kalitesi</span>
+              <span class="control-value" id="qualityValueLabel">%75</span>
+            </div>
+            <input type="range" id="qualitySlider" class="apple-range" min="10" max="100" value="75" oninput="KbReducerTool.onQualitySlider(this.value)" />
+          </div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <span>Çıktı Formatı</span>
+          </div>
+          <select id="outputFormat" class="apple-select-sm" onchange="KbReducerTool.reprocessAll()">
+            <option value="image/jpeg">JPG (En uyumlu ve hafif)</option>
+            <option value="image/webp">WEBP (Modern ve yüksek sıkıştırma)</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <span>Maksimum Genişlik Sınırı</span>
+          </div>
+          <select id="maxDimension" class="apple-select-sm" onchange="KbReducerTool.reprocessAll()">
+            <option value="0">Orijinal çözünürlüğü koru</option>
+            <option value="1920">1920 px (Full HD)</option>
+            <option value="1280">1280 px (Web / Portal)</option>
+            <option value="800">800 px (Belge / Vesikalık)</option>
+          </select>
+        </div>
+
+        <button type="button" class="primary-action-btn" id="reprocessBtn" disabled onclick="KbReducerTool.reprocessAll()">
+          Yeniden Sıkıştır
+        </button>
+
+        <button type="button" class="secondary-action-btn" id="addMoreBtn" onclick="document.getElementById('fileInput').click()">
+          + Yeni Fotoğraf Ekle
+        </button>
+      </aside>
+
+      <section class="drop-area-card" aria-label="Dosya Yükleme ve Sonuçlar">
+        <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/bmp" multiple hidden />
+
+        <div class="dropzone" id="dropzone" onclick="document.getElementById('fileInput').click()">
+          <div class="dropzone-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 8 12 3 7 8"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+          </div>
+          <h2>Fotoğrafları buraya sürükleyin veya seçin</h2>
+          <p>JPG, PNG veya WEBP formatında tekli ya da çoklu fotoğraf yükleyebilirsiniz.</p>
+          <span class="select-files-pill">Cihazdan Fotoğraf Seç</span>
+        </div>
+
+        <div class="results-toolbar" id="resultsToolbar">
+          <div class="results-summary" id="resultsSummary">0 dosya işlendi</div>
+          <div class="toolbar-actions">
+            <button type="button" class="mini-pill-btn red" onclick="KbReducerTool.downloadAll()">Tümünü İndir</button>
+            <button type="button" class="mini-pill-btn" onclick="KbReducerTool.clearAll()">Listeyi Temizle</button>
+          </div>
+        </div>
+
+        <div class="file-list" id="fileList"></div>
+      </section>
+    </div>
+
+    <article class="seo-info-card">
+      <h2>Fotoğraf KB Küçültme Nasıl Çalışır?</h2>
+      <p>
+        ŞipşakOlsun Fotoğraf KB Küçültücü, yüklediğiniz görselleri hiçbir sunucuya aktarmadan doğrudan tarayıcınızın HTML5 Canvas motoru üzerinde işler. Hedef KB modunda ikili arama (binary search) algoritması kullanılarak belirlediğiniz boyut sınırının hemen altında kalan en yüksek görüntü kalitesi otomatik hesaplanır.
+      </p>
+      <p>
+        Eğer yüksek çözünürlüklü bir telefon fotoğrafı yalnızca kalite ayarıyla hedef KB değerine (örneğin 50 KB veya 100 KB) inmiyorsa, sistem en-boy oranını bozmadan çözünürlüğü kademeli olarak ölçeklendirir ve dosyayı tam istediğiniz boyuta getirir.
+      </p>
+    </article>
+  </main>
+
+  <footer id="site-footer"></footer>
+</div>
+
+<script src="../../assets/js/app.js"></script>
+<script src="../../assets/js/tools/kb-kucultucu.js"></script>
+</body>
+</html>

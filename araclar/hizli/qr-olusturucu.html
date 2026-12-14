@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Logolu QR Kod Oluşturucu — Wi-Fi, URL, WhatsApp QR Yapma | ŞipşakOlsun</title>
+  <meta name="description" content="Web sitesi, Wi-Fi ağı, WhatsApp hattı veya metinleriniz için merkezine kendi logonuzu ekleyebileceğiniz yüksek çözünürlüklü PNG ve SVG QR kodlar oluşturun." />
+  <meta name="keywords" content="qr kod oluşturucu, logolu qr kod yapma, wifi qr kod oluşturma, whatsapp qr kod, ücretsiz qr kod generator, svg qr kod indir" />
+  <meta name="author" content="ŞipşakOlsun" />
+  <meta name="publisher" content="ŞipşakOlsun" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="googlebot" content="index, follow" />
+  <link rel="canonical" href="https://sipsakolsun.com.tr/araclar/diger/qr-olusturucu.html" />
+  <link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/diger/qr-olusturucu.html" />
+
+  <meta name="theme-color" content="#d91a2a" />
+  <meta name="application-name" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-title" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="icon" type="image/jpeg" href="../../assets/img/logo.jpg" />
+  <link rel="apple-touch-icon" href="../../assets/img/logo.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ŞipşakOlsun" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://sipsakolsun.com.tr/araclar/diger/qr-olusturucu.html" />
+  <meta property="og:title" content="Anında Logolu QR Kod Oluşturucu | ŞipşakOlsun" />
+  <meta property="og:description" content="URL, Wi-Fi, WhatsApp ve metinler için merkezine logonuzu ekleyebileceğiniz ücretsiz QR kod oluşturucu." />
+  <meta property="og:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1080" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Anında Logolu QR Kod Oluşturucu — ŞipşakOlsun" />
+  <meta name="twitter:description" content="Logolu, renkli, yüksek çözünürlüklü PNG ve SVG QR kodları saniyeler içinde üretin." />
+  <meta name="twitter:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="../../assets/css/main.css" />
+
+  <style>
+    .tool-hero {
+      max-width: 1160px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 34px 24px 18px;
+    }
+
+    .breadcrumb-nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--fg-secondary);
+      margin-bottom: 14px;
+    }
+
+    .breadcrumb-nav a:hover {
+      color: var(--red);
+    }
+
+    .tool-header-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 36px 40px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .tool-header-card h1 {
+      font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.12;
+      margin-bottom: 10px;
+    }
+
+    .tool-header-card p {
+      font-size: 0.98rem;
+      color: var(--fg-secondary);
+      line-height: 1.6;
+      max-width: 660px;
+    }
+
+    .privacy-badge-pill {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(22, 163, 74, 0.08);
+      border: 0.5px solid rgba(22, 163, 74, 0.22);
+      color: #15803d;
+      padding: 10px 16px;
+      border-radius: 980px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .qr-workspace {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .config-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 28px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .type-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .type-tab {
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 11px 10px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--fg-secondary);
+      cursor: pointer;
+      transition: all 0.18s var(--ease-apple);
+    }
+
+    .type-tab:hover {
+      border-color: var(--red);
+      color: var(--fg-primary);
+    }
+
+    .type-tab.active {
+      background: var(--red);
+      border-color: var(--red);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(217, 26, 42, 0.2);
+    }
+
+    .form-section {
+      margin-bottom: 22px;
+      padding-bottom: 20px;
+      border-bottom: 0.5px solid var(--border-subtle);
+    }
+
+    .field-block {
+      margin-bottom: 14px;
+    }
+
+    .field-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .field-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      margin-bottom: 7px;
+    }
+
+    .field-val-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--red);
+      font-weight: 600;
+    }
+
+    .apple-input,
+    .apple-textarea,
+    .apple-select {
+      width: 100%;
+      background: var(--bg-page);
+      border: 1px solid transparent;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 15px;
+      color: var(--fg-primary);
+      outline: none;
+      transition: all 0.2s ease;
+    }
+
+    .apple-textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .apple-input:focus,
+    .apple-textarea:focus,
+    .apple-select:focus {
+      background: #ffffff;
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px var(--red-tint);
+    }
+
+    .two-col-fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .sub-heading {
+      font-size: 0.96rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: var(--fg-primary);
+    }
+
+    .logo-upload-box {
+      border: 1.5px dashed rgba(29, 29, 31, 0.18);
+      background: var(--bg-page);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      transition: all 0.2s ease;
+    }
+
+    .logo-upload-box:hover {
+      border-color: var(--red);
+    }
+
+    .logo-preview-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo-mini-thumb {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 0.5px solid var(--border-strong);
+      object-fit: contain;
+      padding: 4px;
+      flex-shrink: 0;
+    }
+
+    .logo-info-text strong {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--fg-primary);
+    }
+
+    .logo-info-text span {
+      font-size: 0.76rem;
+      color: var(--fg-secondary);
+    }
+
+    .logo-btns {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .mini-pill-btn {
+      background: #ffffff;
+      border: 0.5px solid var(--border-strong);
+      color: var(--fg-primary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 980px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .mini-pill-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .logo-options-drawer {
+      display: none;
+      margin-top: 14px;
+      padding: 16px;
+      background: var(--bg-page);
+      border-radius: 14px;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .shape-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .shape-pill {
+      background: #ffffff;
+      border: 0.5px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 8px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--fg-secondary);
+      cursor: pointer;
+    }
+
+    .shape-pill.active {
+      background: var(--red);
+      border-color: var(--red);
+      color: #ffffff;
+    }
+
+    .color-control-card {
+      background: var(--bg-page);
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .color-control-card span {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+    }
+
+    .color-swatch-input {
+      width: 34px;
+      height: 30px;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .apple-range {
+      width: 100%;
+      accent-color: var(--red);
+      cursor: pointer;
+    }
+
+    .preview-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 28px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: sticky;
+      top: 76px;
+    }
+
+    .preview-header {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .preview-header h2 {
+      font-size: 1.02rem;
+      font-weight: 700;
+    }
+
+    .ecc-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #15803d;
+      background: rgba(22, 163, 74, 0.1);
+      padding: 4px 10px;
+      border-radius: 980px;
+    }
+
+    .qr-stage {
+      width: 100%;
+      max-width: 320px;
+      aspect-ratio: 1 / 1;
+      background: var(--bg-page);
+      border-radius: 20px;
+      padding: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 0.5px solid var(--border-subtle);
+      margin-bottom: 18px;
+    }
+
+    #qrPreviewCanvas {
+      width: 100%;
+      height: 100%;
+      border-radius: 12px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+      background: #ffffff;
+    }
+
+    .download-grid {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .primary-dl-btn {
+      width: 100%;
+      background: var(--red);
+      color: #ffffff;
+      border: none;
+      border-radius: 13px;
+      padding: 14px 16px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s var(--ease-spring), box-shadow 0.2s ease;
+    }
+
+    .primary-dl-btn:hover {
+      background: var(--red-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(217, 26, 42, 0.24);
+    }
+
+    .secondary-dl-btn {
+      background: var(--bg-page);
+      color: var(--fg-primary);
+      border: 0.5px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .secondary-dl-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .seo-info-card {
+      margin-top: 22px;
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 32px 36px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .seo-info-card h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .seo-info-card p {
+      font-size: 0.92rem;
+      color: var(--fg-secondary);
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .tool-header-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 26px 22px;
+      }
+
+      .qr-workspace {
+        grid-template-columns: 1fr;
+      }
+
+      .preview-card {
+        position: static;
+      }
+
+      .tool-hero {
+        padding: 20px 16px 12px;
+      }
+
+      .type-tabs {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .two-col-fields {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Anında Logolu QR Kod Oluşturucu — ŞipşakOlsun",
+        "url": "https://sipsakolsun.com.tr/araclar/diger/qr-olusturucu.html",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web Browser",
+        "inLanguage": "tr-TR",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TRY"
+        },
+        "description": "URL, Wi-Fi ağı, WhatsApp ve metinler için merkezine kendi logonuzu ekleyebileceğiniz ücretsiz ve yüksek çözünürlüklü QR kod oluşturucu."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": "https://sipsakolsun.com.tr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "QR Kod Oluşturucu",
+            "item": "https://sipsakolsun.com.tr/araclar/diger/qr-olusturucu.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<div class="ambient-bg" aria-hidden="true"></div>
+
+<div class="site-shell">
+  <header id="site-header"></header>
+
+  <section class="tool-hero" aria-label="Araç Başlığı">
+    <nav class="breadcrumb-nav" aria-label="Gezinti Yolu">
+      <a href="../../index.html">Ana Sayfa</a>
+      <span>›</span>
+      <span>Diğer Araçlar</span>
+      <span>›</span>
+      <strong>Anında QR Kod Oluşturucu</strong>
+    </nav>
+
+    <div class="tool-header-card">
+      <div>
+        <h1>Anında Logolu QR Kod Oluşturucu</h1>
+        <p>
+          Web siteniz, restoran menünüz, Wi-Fi ağınız veya WhatsApp hattınız için merkezine kendi marka logonuzu yerleştirebileceğiniz yüksek çözünürlüklü PNG ve vektörel SVG QR kodlar oluşturun.
+        </p>
+      </div>
+      <div class="privacy-badge-pill">
+        <span aria-hidden="true">🔒</span>
+        <span>Süresiz & Reklamsız QR</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="qr-workspace">
+      <section class="config-card" aria-label="QR Kod İçeriği ve Tasarım">
+        <div class="type-tabs" role="tablist">
+          <button type="button" class="type-tab active" data-type="url" onclick="QrGeneratorTool.setType('url', this)">🔗 Web / URL</button>
+          <button type="button" class="type-tab" data-type="wifi" onclick="QrGeneratorTool.setType('wifi', this)">📶 Wi-Fi Ağı</button>
+          <button type="button" class="type-tab" data-type="whatsapp" onclick="QrGeneratorTool.setType('whatsapp', this)">💬 WhatsApp</button>
+          <button type="button" class="type-tab" data-type="text" onclick="QrGeneratorTool.setType('text', this)">📝 Serbest Metin</button>
+          <button type="button" class="type-tab" data-type="email" onclick="QrGeneratorTool.setType('email', this)">✉️ E-Posta</button>
+          <button type="button" class="type-tab" data-type="phone" onclick="QrGeneratorTool.setType('phone', this)">📞 Telefon</button>
+        </div>
+
+        <div class="form-section">
+          <div id="fields-url" class="type-fields">
+            <div class="field-block">
+              <label class="field-label" for="qrUrlInput">Web Sitesi veya Bağlantı Adresi</label>
+              <input type="url" id="qrUrlInput" class="apple-input" value="https://sipsakolsun.com.tr" placeholder="https://ornek.com" oninput="QrGeneratorTool.render()" />
+            </div>
+          </div>
+
+          <div id="fields-wifi" class="type-fields" style="display: none;">
+            <div class="two-col-fields field-block">
+              <div>
+                <label class="field-label" for="wifiSsid">Ağ Adı (SSID)</label>
+                <input type="text" id="wifiSsid" class="apple-input" placeholder="Kafe_WiFi" oninput="QrGeneratorTool.render()" />
+              </div>
+              <div>
+                <label class="field-label" for="wifiEncryption">Şifreleme Türü</label>
+                <select id="wifiEncryption" class="apple-select" onchange="QrGeneratorTool.render()">
+                  <option value="WPA">WPA / WPA2 / WPA3</option>
+                  <option value="WEP">WEP</option>
+                  <option value="nopass">Şifresiz Açık Ağ</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-block">
+              <label class="field-label" for="wifiPassword">Wi-Fi Şifresi</label>
+              <input type="text" id="wifiPassword" class="apple-input" placeholder="Ağ parolasını yazın" oninput="QrGeneratorTool.render()" />
+            </div>
+          </div>
+
+          <div id="fields-whatsapp" class="type-fields" style="display: none;">
+            <div class="field-block">
+              <label class="field-label" for="waPhone">Telefon Numarası (Ülke Koduyla)</label>
+              <input type="tel" id="waPhone" class="apple-input" placeholder="905551234567" oninput="QrGeneratorTool.render()" />
+            </div>
+            <div class="field-block">
+              <label class="field-label" for="waMessage">Hazır Karşılama Mesajı (İsteğe Bağlı)</label>
+              <input type="text" id="waMessage" class="apple-input" placeholder="Merhaba, bilgi almak istiyorum." oninput="QrGeneratorTool.render()" />
+            </div>
+          </div>
+
+          <div id="fields-text" class="type-fields" style="display: none;">
+            <div class="field-block">
+              <label class="field-label" for="qrTextInput">QR İçine Kodlanacak Metin</label>
+              <textarea id="qrTextInput" class="apple-textarea" placeholder="Not, IBAN, adres veya şifre yazın..." oninput="QrGeneratorTool.render()"></textarea>
+            </div>
+          </div>
+
+          <div id="fields-email" class="type-fields" style="display: none;">
+            <div class="field-block">
+              <label class="field-label" for="mailTo">Alıcı E-Posta Adresi</label>
+              <input type="email" id="mailTo" class="apple-input" placeholder="iletisim@sirket.com" oninput="QrGeneratorTool.render()" />
+            </div>
+            <div class="field-block">
+              <label class="field-label" for="mailSubject">Konu Başlığı</label>
+              <input type="text" id="mailSubject" class="apple-input" placeholder="Teklif Talebi" oninput="QrGeneratorTool.render()" />
+            </div>
+          </div>
+
+          <div id="fields-phone" class="type-fields" style="display: none;">
+            <div class="field-block">
+              <label class="field-label" for="phoneNumberInput">Aranacak Telefon Numarası</label>
+              <input type="tel" id="phoneNumberInput" class="apple-input" placeholder="+90 555 000 00 00" oninput="QrGeneratorTool.render()" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h3 class="sub-heading">Merkez Logo Ekleme (İsteğe Bağlı)</h3>
+          <input type="file" id="logoFileInput" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden />
+
+          <div class="logo-upload-box">
+            <div class="logo-preview-wrap">
+              <img id="logoThumbPreview" src="../../assets/img/logo.jpg" alt="Logo Önizleme" class="logo-mini-thumb" />
+              <div class="logo-info-text">
+                <strong id="logoStatusTitle">Henüz logo eklenmedi</strong>
+                <span id="logoStatusSub">PNG, JPG veya SVG marka logonuzu merkeze koyun</span>
+              </div>
+            </div>
+            <div class="logo-btns">
+              <button type="button" class="mini-pill-btn" onclick="document.getElementById('logoFileInput').click()">Logo Seç</button>
+              <button type="button" class="mini-pill-btn" id="removeLogoBtn" style="display: none;" onclick="QrGeneratorTool.removeLogo()">Kaldır</button>
+            </div>
+          </div>
+
+          <div class="logo-options-drawer" id="logoOptionsDrawer">
+            <div>
+              <div class="field-label">
+                <span>Logo Boyutu Oranı</span>
+                <span class="field-val-tag" id="logoScaleLabel">%22</span>
+              </div>
+              <input type="range" id="logoScaleSlider" class="apple-range" min="14" max="28" value="22" oninput="QrGeneratorTool.onLogoScaleChange(this.value)" />
+            </div>
+
+            <div>
+              <div class="field-label">
+                <span>Logo Çerçeve Şekli</span>
+              </div>
+              <div class="shape-pills">
+                <button type="button" class="shape-pill active" data-shape="rounded" onclick="QrGeneratorTool.setLogoShape('rounded', this)">Yuvarlatılmış</button>
+                <button type="button" class="shape-pill" data-shape="circle" onclick="QrGeneratorTool.setLogoShape('circle', this)">Yuvarlak</button>
+                <button type="button" class="shape-pill" data-shape="square" onclick="QrGeneratorTool.setLogoShape('square', this)">Kare</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="sub-heading">Renk ve Çözünürlük</h3>
+          <div class="two-col-fields field-block">
+            <div class="color-control-card">
+              <span>QR Kodu Rengi</span>
+              <input type="color" id="qrFgColor" class="color-swatch-input" value="#1d1d1f" oninput="QrGeneratorTool.render()" />
+            </div>
+            <div class="color-control-card">
+              <span>Arka Plan Rengi</span>
+              <input type="color" id="qrBgColor" class="color-swatch-input" value="#ffffff" oninput="QrGeneratorTool.render()" />
+            </div>
+          </div>
+
+          <div class="field-block">
+            <label class="field-label" for="qrExportSize">İndirme Çözünürlüğü</label>
+            <select id="qrExportSize" class="apple-select">
+              <option value="512">512 × 512 px (Web & Sosyal Medya)</option>
+              <option value="1024" selected>1024 × 1024 px (Yüksek Kalite)</option>
+              <option value="2048">2048 × 2048 px (Matbaa & Baskı)</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <aside class="preview-card" aria-label="Canlı QR Önizleme">
+        <div class="preview-header">
+          <h2>Canlı QR Önizleme</h2>
+          <span class="ecc-tag" id="eccBadge">ECC: Level M</span>
+        </div>
+
+        <div class="qr-stage">
+          <canvas id="qrPreviewCanvas" width="600" height="600"></canvas>
+        </div>
+
+        <button type="button" class="primary-dl-btn" style="margin-bottom: 10px;" onclick="QrGeneratorTool.downloadRaster('png')">
+          PNG Olarak İndir (Şeffaf/Net)
+        </button>
+
+        <div class="download-grid">
+          <button type="button" class="secondary-dl-btn" onclick="QrGeneratorTool.downloadRaster('jpg')">JPG İndir</button>
+          <button type="button" class="secondary-dl-btn" onclick="QrGeneratorTool.downloadSvg()">SVG Vektör İndir</button>
+        </div>
+      </aside>
+    </div>
+
+    <article class="seo-info-card">
+      <h2>Logolu QR Kodlar Okuma Sorunu Yaşatır mı?</h2>
+      <p>
+        QR kod standartlarında <strong>Hata Düzeltme Seviyesi (Error Correction Level)</strong> bulunur. ŞipşakOlsun QR Oluşturucu, merkezine logo eklediğiniz anda hata düzeltme kapasitesini otomatik olarak en üst düzey olan <strong>Level H (%30)</strong> moduna geçirir.
+      </p>
+      <p>
+        Bu sayede QR kodun ortasındaki alan marka logonuzla kaplansa bile hem iPhone hem Android kameraları kodu milisaniyeler içinde hatasız okur. Oluşturduğunuz kodlar yönlendirme sunucusuna bağlı değildir; ömür boyu süresiz olarak çalışır.
+      </p>
+    </article>
+  </main>
+
+  <footer id="site-footer"></footer>
+</div>
+
+<script src="https://unpkg.com/qrcode-generator@1.4.4/qrcode.js"></script>
+<script src="../../assets/js/app.js"></script>
+<script src="../../assets/js/tools/qr-olusturucu.js"></script>
+</body>
+</html>

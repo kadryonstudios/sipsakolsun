@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>İletişim — ŞipşakOlsun | Öneri, Destek ve İş Birliği</title>
+  <meta name="description" content="ŞipşakOlsun ile iletişime geçin. Yeni araç önerileri, hata bildirimleri, teknik destek ve reklam/iş birliği talepleriniz için bize ulaşın." />
+  <meta name="keywords" content="şipşakolsun iletişim, destek, yeni araç önerisi, hata bildirimi, iş birliği" />
+  <meta name="author" content="ŞipşakOlsun" />
+  <meta name="publisher" content="ŞipşakOlsun" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="googlebot" content="index, follow" />
+  <link rel="canonical" href="https://sipsakolsun.com.tr/iletisim.html" />
+  <link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/iletisim.html" />
+
+  <meta name="theme-color" content="#d91a2a" />
+  <meta name="application-name" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-title" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/jpeg" href="assets/img/logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/img/logo.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ŞipşakOlsun" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://sipsakolsun.com.tr/iletisim.html" />
+  <meta property="og:title" content="İletişim — ŞipşakOlsun" />
+  <meta property="og:description" content="Yeni araç fikirleriniz, teknik sorularınız veya iş birliği talepleriniz için bizimle iletişime geçin." />
+  <meta property="og:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1080" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="İletişim — ŞipşakOlsun" />
+  <meta name="twitter:description" content="Öneri, hata bildirimi ve iş birliği için ŞipşakOlsun iletişim kanalları." />
+  <meta name="twitter:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="assets/css/main.css" />
+
+  <style>
+    .contact-hero {
+      max-width: 1160px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 38px 24px 20px;
+    }
+
+    .contact-hero-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 44px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-md);
+      max-width: 100%;
+    }
+
+    .contact-hero-card h1 {
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+
+    .contact-hero-card p {
+      font-size: 1.05rem;
+      color: var(--fg-secondary);
+      line-height: 1.65;
+      max-width: 680px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .form-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 36px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .form-card h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .form-sub {
+      font-size: 0.9rem;
+      color: var(--fg-secondary);
+      margin-bottom: 24px;
+    }
+
+    .form-row-two {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 18px;
+    }
+
+    .field-group label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+    }
+
+    .apple-input,
+    .apple-select,
+    .apple-textarea {
+      width: 100%;
+      background: var(--bg-page);
+      border: 1px solid transparent;
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-family: inherit;
+      font-size: 16px;
+      color: var(--fg-primary);
+      outline: none;
+      transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .apple-input:focus,
+    .apple-select:focus,
+    .apple-textarea:focus {
+      background: #ffffff;
+      border-color: var(--red);
+      box-shadow: 0 0 0 4px var(--red-tint);
+    }
+
+    .apple-textarea {
+      min-height: 136px;
+      resize: vertical;
+      line-height: 1.55;
+    }
+
+    .topic-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .topic-pill {
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-subtle);
+      color: var(--fg-secondary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 980px;
+      cursor: pointer;
+      transition: all 0.2s var(--ease-apple);
+    }
+
+    .topic-pill.active {
+      background: var(--red);
+      color: #ffffff;
+      border-color: var(--red);
+      box-shadow: 0 4px 12px rgba(217, 26, 42, 0.22);
+    }
+
+    .submit-apple-btn {
+      width: 100%;
+      background: var(--red);
+      color: #ffffff;
+      border: none;
+      border-radius: 14px;
+      padding: 15px 24px;
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.2s ease, transform 0.2s var(--ease-spring), box-shadow 0.2s ease;
+    }
+
+    .submit-apple-btn:hover {
+      background: var(--red-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(217, 26, 42, 0.24);
+    }
+
+    .submit-apple-btn:active {
+      transform: scale(0.985);
+    }
+
+    .form-feedback {
+      display: none;
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(22, 163, 74, 0.08);
+      border: 1px solid rgba(22, 163, 74, 0.24);
+      color: #15803d;
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .info-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .info-tile {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .info-tile-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--red);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .info-tile h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin-bottom: 8px;
+    }
+
+    .info-tile p {
+      font-size: 0.88rem;
+      color: var(--fg-secondary);
+      line-height: 1.58;
+      margin-bottom: 14px;
+    }
+
+    .mail-copy-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-page);
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 0.5px solid var(--border-strong);
+      gap: 10px;
+    }
+
+    .mail-address {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .copy-mini-btn {
+      background: #ffffff;
+      border: 0.5px solid var(--border-strong);
+      color: var(--fg-primary);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .copy-mini-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    @media (max-width: 900px) {
+      .contact-grid,
+      .form-row-two {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-hero {
+        padding: 20px 16px 12px;
+      }
+
+      .contact-hero-card,
+      .form-card {
+        padding: 26px 20px;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": "https://sipsakolsun.com.tr/iletisim.html#webpage",
+        "url": "https://sipsakolsun.com.tr/iletisim.html",
+        "name": "İletişim — ŞipşakOlsun",
+        "description": "ŞipşakOlsun yeni araç önerileri, hata bildirimleri, teknik destek ve iş birliği iletişim sayfası.",
+        "inLanguage": "tr-TR",
+        "isPartOf": {
+          "@id": "https://sipsakolsun.com.tr/#website"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": "https://sipsakolsun.com.tr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "İletişim",
+            "item": "https://sipsakolsun.com.tr/iletisim.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<div class="ambient-bg" aria-hidden="true"></div>
+
+<div class="site-shell">
+  <header id="site-header"></header>
+
+  <section class="contact-hero" aria-label="İletişim Giriş">
+    <div class="contact-hero-card">
+      <div class="apple-kicker">
+        <span class="apple-kicker-dot" aria-hidden="true"></span>
+        <span>DESTEK & İŞ BİRLİĞİ</span>
+      </div>
+      <h1>Fikrini paylaş, birlikte geliştirelim.</h1>
+      <p>
+        Platforma eklenmesini istediğin yeni bir araç fikri, karşılaştığın teknik bir durum veya iş birliği talebin için aşağıdaki formu doldurabilir ya da doğrudan e-posta gönderebilirsin.
+      </p>
+    </div>
+  </section>
+
+  <main>
+    <div class="contact-grid">
+      <section class="form-card" aria-label="İletişim Formu">
+        <h2>Mesaj Gönder</h2>
+        <p class="form-sub">Konu başlığını seçip mesajını yazdığında e-posta istemcin otomatik olarak hazırlanır.</p>
+
+        <div class="topic-pills" role="group" aria-label="Konu Seçimi">
+          <button type="button" class="topic-pill active" onclick="selectTopic(this, 'Yeni Araç Önerisi')">Yeni Araç Önerisi</button>
+          <button type="button" class="topic-pill" onclick="selectTopic(this, 'Hata / Teknik Bildirim')">Hata Bildirimi</button>
+          <button type="button" class="topic-pill" onclick="selectTopic(this, 'Reklam & İş Birliği')">İş Birliği</button>
+          <button type="button" class="topic-pill" onclick="selectTopic(this, 'Genel Soru')">Genel Soru</button>
+        </div>
+
+        <form id="contactForm" onsubmit="handleContactSubmit(event)">
+          <input type="hidden" id="selectedTopic" value="Yeni Araç Önerisi" />
+
+          <div class="form-row-two">
+            <div class="field-group">
+              <label for="senderName">Adınız Soyadınız</label>
+              <input type="text" id="senderName" class="apple-input" placeholder="Örn: Ahmet Yılmaz" required />
+            </div>
+
+            <div class="field-group">
+              <label for="senderEmail">E-Posta Adresiniz</label>
+              <input type="email" id="senderEmail" class="apple-input" placeholder="ornek@eposta.com" required />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="relatedTool">İlgili Araç (İsteğe Bağlı)</label>
+            <select id="relatedTool" class="apple-select">
+              <option value="Genel / Platform">Genel / Tüm Platform</option>
+              <option value="Fotoğraf KB Küçültücü">Fotoğraf KB Küçültücü</option>
+              <option value="Önlü-Arkalı Kimlik PDF">Önlü-Arkalı Kimlik → Tek PDF</option>
+              <option value="Görsel Format Dönüştürücü">Görsel Format Dönüştürücü</option>
+              <option value="Fotoğraf Boyutlandırıcı">Fotoğraf Boyutlandırıcı</option>
+              <option value="PDF Birleştirici / Bölücü">PDF Birleştirici / Sayfa Ayırıcı</option>
+              <option value="QR Kod / IBAN / Şifre Araçları">QR Kod / IBAN / Şifre Araçları</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="senderMessage">Mesajınız</label>
+            <textarea id="senderMessage" class="apple-textarea" placeholder="Talebinizi veya önerinizi kısaca açıklayın..." required></textarea>
+          </div>
+
+          <button type="submit" class="submit-apple-btn">
+            <span>Mesajı Gönder</span>
+            <span aria-hidden="true">›</span>
+          </button>
+
+          <div class="form-feedback" id="formFeedback" role="status">
+            Mesajınız hazırlandı ve e-posta uygulamanıza yönlendirildi. Alternatif olarak sağdaki e-posta adresini kopyalayarak da doğrudan ulaşabilirsiniz.
+          </div>
+        </form>
+      </section>
+
+      <aside class="info-stack" aria-label="Doğrudan İletişim Kanalları">
+        <div class="info-tile">
+          <span class="info-tile-label">Doğrudan E-Posta</span>
+          <h3>Kurumsal İletişim Adresi</h3>
+          <p>Form kullanmadan doğrudan kendi mail hesabınız üzerinden mesaj göndermek için adresi kopyalayabilirsiniz.</p>
+          <div class="mail-copy-box">
+            <span class="mail-address" id="officialMail">kadryonc@kadryon.com.tr</span>
+            <button type="button" class="copy-mini-btn" id="copyMailBtn" onclick="copyOfficialMail()">Kopyala</button>
+          </div>
+        </div>
+
+        <div class="info-tile">
+          <span class="info-tile-label">Geri Bildirim</span>
+          <h3>Hangi aracı ekleyelim?</h3>
+          <p>Sınav başvurularında, okul işlemlerinde veya ofis işlerinde sıkça ihtiyaç duyduğun bir dosya dönüşümü varsa bize yaz; tamamen tarayıcı içi çalışan yeni araç olarak ekleyelim.</p>
+        </div>
+
+        <div class="info-tile">
+          <span class="info-tile-label">Güvenlik Hatırlatması</span>
+          <h3>Belge göndermeyin</h3>
+          <p>Tüm araçlarımız cihazınızda çalıştığı için destek taleplerinizde T.C. kimlik fotoğrafı veya kişisel belgelerinizi e-posta ekinde göndermenize gerek yoktur.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+</div>
+
+<script src="assets/js/app.js"></script>
+<script>
+  function selectTopic(btn, topicName) {
+    document.querySelectorAll('.topic-pill').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('selectedTopic').value = topicName;
+  }
+
+  function copyOfficialMail() {
+    const mail = document.getElementById('officialMail').textContent.trim();
+    const btn = document.getElementById('copyMailBtn');
+    navigator.clipboard.writeText(mail).then(() => {
+      btn.textContent = 'Kopyalandı ✓';
+      setTimeout(() => {
+        btn.textContent = 'Kopyala';
+      }, 2000);
+    });
+  }
+
+  function handleContactSubmit(e) {
+    e.preventDefault();
+    const topic = document.getElementById('selectedTopic').value;
+    const name = document.getElementById('senderName').value.trim();
+    const email = document.getElementById('senderEmail').value.trim();
+    const tool = document.getElementById('relatedTool').value;
+    const msg = document.getElementById('senderMessage').value.trim();
+
+    const subject = encodeURIComponent(`[ŞipşakOlsun - ${topic}] ${name}`);
+    const body = encodeURIComponent(
+      `Gönderen: ${name}\nE-Posta: ${email}\nKonu: ${topic}\nİlgili Araç: ${tool}\n\nMesaj:\n${msg}`
+    );
+
+    document.getElementById('formFeedback').style.display = 'block';
+    window.location.href = `mailto:kadryonc@kadryon.com.tr?subject=${subject}&body=${body}`;
+  }
+</script>
+</body>
+</html>

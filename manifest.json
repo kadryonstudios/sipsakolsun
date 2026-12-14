@@ -1,0 +1,18 @@
+{
+  "name": "ŞipşakOlsun — Hızlı Dosya & PDF Araçları",
+  "short_name": "ŞipşakOlsun",
+  "description": "Sunucuya dosya yüklemeden tarayıcı içinde fotoğraf KB küçültme, kimlik PDF birleştirme ve hızlı araçlar.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d91a2a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/img/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

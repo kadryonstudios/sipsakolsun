@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Fotoğraf Boyutlandırıcı & Vesikalık Ölçekleyici (Piksel, ÖSYM, Sosyal Medya) | ŞipşakOlsun</title>
+  <meta name="description" content="Fotoğraflarınızı ÖSYM biyometrik vesikalık, pasaport, Instagram, YouTube veya özel piksel ve yüzde ölçülerine göre kalite kaybı olmadan boyutlandırın ve kırpın." />
+  <meta name="keywords" content="fotoğraf boyutlandırıcı, resim piksel değiştirme, vesikalık fotoğraf boyutlandırma, ösym fotoğraf ölçüsü, resim kırpma ve ölçekleme, toplu fotoğraf boyutlandırma" />
+  <meta name="author" content="ŞipşakOlsun" />
+  <meta name="publisher" content="ŞipşakOlsun" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="googlebot" content="index, follow" />
+  <link rel="canonical" href="https://sipsakolsun.com.tr/araclar/gorsel/boyutlandirici.html" />
+  <link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/gorsel/boyutlandirici.html" />
+
+  <meta name="theme-color" content="#d91a2a" />
+  <meta name="application-name" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-title" content="ŞipşakOlsun" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="icon" type="image/jpeg" href="../../assets/img/logo.jpg" />
+  <link rel="apple-touch-icon" href="../../assets/img/logo.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ŞipşakOlsun" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://sipsakolsun.com.tr/araclar/gorsel/boyutlandirici.html" />
+  <meta property="og:title" content="Fotoğraf Boyutlandırıcı & Vesikalık Ölçekleyici | ŞipşakOlsun" />
+  <meta property="og:description" content="Görsellerinizi biyometrik vesikalık, sosyal medya veya özel piksel ölçülerine cihazınızda saniyeler içinde uyarlayın." />
+  <meta property="og:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1080" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fotoğraf Boyutlandırıcı — ŞipşakOlsun" />
+  <meta name="twitter:description" content="Piksel, yüzde ve hazır vesikalık şablonlarıyla toplu fotoğraf boyutlandırma." />
+  <meta name="twitter:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="../../assets/css/main.css" />
+
+  <style>
+    .tool-hero {
+      max-width: 1160px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 34px 24px 18px;
+    }
+
+    .breadcrumb-nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--fg-secondary);
+      margin-bottom: 14px;
+    }
+
+    .breadcrumb-nav a:hover {
+      color: var(--red);
+    }
+
+    .tool-header-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 36px 40px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .tool-header-card h1 {
+      font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.12;
+      margin-bottom: 10px;
+    }
+
+    .tool-header-card p {
+      font-size: 0.98rem;
+      color: var(--fg-secondary);
+      line-height: 1.6;
+      max-width: 660px;
+    }
+
+    .privacy-badge-pill {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(22, 163, 74, 0.08);
+      border: 0.5px solid rgba(22, 163, 74, 0.22);
+      color: #15803d;
+      padding: 10px 16px;
+      border-radius: 980px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 390px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .control-panel {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 28px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 76px;
+    }
+
+    .panel-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin-bottom: 16px;
+    }
+
+    .mode-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--bg-page);
+      padding: 4px;
+      border-radius: 12px;
+      margin-bottom: 18px;
+    }
+
+    .mode-btn {
+      border: none;
+      background: transparent;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--fg-secondary);
+      padding: 9px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.2s var(--ease-apple);
+    }
+
+    .mode-btn.active {
+      background: #ffffff;
+      color: var(--fg-primary);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .control-group {
+      margin-bottom: 18px;
+    }
+
+    .control-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      margin-bottom: 8px;
+    }
+
+    .control-value {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--red);
+      font-weight: 600;
+    }
+
+    .preset-templates {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .tpl-chip {
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-subtle);
+      border-radius: 11px;
+      padding: 9px 10px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.18s var(--ease-apple);
+    }
+
+    .tpl-chip strong {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--fg-primary);
+    }
+
+    .tpl-chip span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--fg-secondary);
+    }
+
+    .tpl-chip:hover {
+      border-color: var(--red);
+    }
+
+    .tpl-chip.active {
+      background: var(--red);
+      border-color: var(--red);
+    }
+
+    .tpl-chip.active strong,
+    .tpl-chip.active span {
+      color: #ffffff;
+    }
+
+    .dim-inputs-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 8px;
+      align-items: end;
+    }
+
+    .dim-field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .dim-field span {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--fg-secondary);
+    }
+
+    .apple-num-input,
+    .apple-select-sm {
+      width: 100%;
+      background: var(--bg-page);
+      border: 1px solid transparent;
+      border-radius: 11px;
+      padding: 11px 12px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--fg-primary);
+      outline: none;
+      transition: all 0.2s ease;
+    }
+
+    .apple-select-sm {
+      font-family: inherit;
+      font-size: 0.86rem;
+    }
+
+    .apple-num-input:focus,
+    .apple-select-sm:focus {
+      background: #ffffff;
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px var(--red-tint);
+    }
+
+    .ratio-lock-btn {
+      width: 38px;
+      height: 41px;
+      border-radius: 11px;
+      border: 0.5px solid var(--border-strong);
+      background: var(--bg-page);
+      color: var(--fg-secondary);
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.18s ease;
+    }
+
+    .ratio-lock-btn.locked {
+      background: var(--red-tint);
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .apple-range {
+      width: 100%;
+      accent-color: var(--red);
+      cursor: pointer;
+    }
+
+    .transform-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .transform-btn {
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 9px 8px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .transform-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .primary-action-btn {
+      width: 100%;
+      background: var(--red);
+      color: #ffffff;
+      border: none;
+      border-radius: 13px;
+      padding: 14px 20px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s var(--ease-spring), box-shadow 0.2s ease;
+    }
+
+    .primary-action-btn:hover:not(:disabled) {
+      background: var(--red-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(217, 26, 42, 0.24);
+    }
+
+    .primary-action-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .secondary-action-btn {
+      width: 100%;
+      margin-top: 10px;
+      background: var(--bg-page);
+      color: var(--fg-primary);
+      border: 0.5px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 12px 18px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .secondary-action-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .drop-area-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 28px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dropzone {
+      border: 1.5px dashed rgba(29, 29, 31, 0.18);
+      background: var(--bg-page);
+      border-radius: var(--radius-lg);
+      padding: 44px 24px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.25s var(--ease-apple);
+    }
+
+    .dropzone:hover,
+    .dropzone.drag-over {
+      border-color: var(--red);
+      background: var(--red-tint);
+    }
+
+    .dropzone-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      background: #ffffff;
+      color: var(--red);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dropzone h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .dropzone p {
+      font-size: 0.88rem;
+      color: var(--fg-secondary);
+      margin-bottom: 16px;
+    }
+
+    .select-files-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--fg-primary);
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: 980px;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .results-toolbar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+      padding-bottom: 14px;
+      border-bottom: 0.5px solid var(--border-subtle);
+    }
+
+    .results-summary {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .mini-pill-btn {
+      background: var(--bg-page);
+      border: 0.5px solid var(--border-strong);
+      color: var(--fg-primary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 980px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .mini-pill-btn.red {
+      background: var(--red);
+      border-color: var(--red);
+      color: #ffffff;
+    }
+
+    .file-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .file-item-card {
+      background: var(--bg-page);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      border: 0.5px solid var(--border-subtle);
+    }
+
+    .file-item-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .file-thumb {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      object-fit: contain;
+      background: #ffffff;
+      flex-shrink: 0;
+      border: 0.5px solid var(--border-subtle);
+    }
+
+    .file-meta {
+      min-width: 0;
+    }
+
+    .file-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--fg-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 4px;
+    }
+
+    .file-stats {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--fg-secondary);
+    }
+
+    .dim-tag {
+      background: var(--red-tint);
+      color: var(--red);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .file-item-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .dl-btn {
+      background: #ffffff;
+      border: 0.5px solid var(--border-strong);
+      color: var(--fg-primary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.18s ease;
+    }
+
+    .dl-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .remove-btn {
+      background: transparent;
+      border: none;
+      color: var(--fg-tertiary);
+      font-size: 1.1rem;
+      cursor: pointer;
+      padding: 6px 8px;
+      border-radius: 8px;
+    }
+
+    .remove-btn:hover {
+      color: var(--red);
+      background: var(--red-tint);
+    }
+
+    .seo-info-card {
+      margin-top: 22px;
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 32px 36px;
+      border: 0.5px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .seo-info-card h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .seo-info-card p {
+      font-size: 0.92rem;
+      color: var(--fg-secondary);
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .tool-header-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 26px 22px;
+      }
+
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .control-panel {
+        position: static;
+      }
+
+      .tool-hero {
+        padding: 20px 16px 12px;
+      }
+
+      .file-item-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .file-item-actions {
+        width: 100%;
+        justify-content: flex-end;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Fotoğraf Boyutlandırıcı — ŞipşakOlsun",
+        "url": "https://sipsakolsun.com.tr/araclar/gorsel/boyutlandirici.html",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web Browser",
+        "inLanguage": "tr-TR",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TRY"
+        },
+        "description": "Görselleri vesikalık, ÖSYM biyometrik, sosyal medya veya özel piksel ölçülerine göre kalite kaybı olmadan boyutlandıran ücretsiz çevrimiçi araç."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": "https://sipsakolsun.com.tr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fotoğraf Boyutlandırıcı",
+            "item": "https://sipsakolsun.com.tr/araclar/gorsel/boyutlandirici.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<div class="ambient-bg" aria-hidden="true"></div>
+
+<div class="site-shell">
+  <header id="site-header"></header>
+
+  <section class="tool-hero" aria-label="Araç Başlığı">
+    <nav class="breadcrumb-nav" aria-label="Gezinti Yolu">
+      <a href="../../index.html">Ana Sayfa</a>
+      <span>›</span>
+      <span>Görsel Araçları</span>
+      <span>›</span>
+      <strong>Fotoğraf Boyutlandırıcı</strong>
+    </nav>
+
+    <div class="tool-header-card">
+      <div>
+        <h1>Fotoğraf Boyutlandırıcı</h1>
+        <p>
+          Görsellerinizi ÖSYM biyometrik vesikalık, pasaport, Instagram, YouTube veya özel piksel ve yüzde ölçülerine göre orantılı şekilde ölçeklendirin, kırpın ya da döndürün.
+        </p>
+      </div>
+      <div class="privacy-badge-pill">
+        <span aria-hidden="true">🔒</span>
+        <span>%100 Cihaz İçi İşlem</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="workspace-grid">
+      <aside class="control-panel" aria-label="Boyutlandırma Ayarları">
+        <h2 class="panel-title">Ölçü ve Yerleşim Ayarları</h2>
+
+        <div class="mode-switch" role="tablist">
+          <button type="button" class="mode-btn active" id="modePixelBtn" onclick="ImageResizerTool.setMode('pixel')">Piksel (px)</button>
+          <button type="button" class="mode-btn" id="modePercentBtn" onclick="ImageResizerTool.setMode('percent')">Yüzde (%)</button>
+        </div>
+
+        <div id="pixelModeControls">
+          <div class="control-group">
+            <div class="control-label">
+              <span>Hazır Kurum & Platform Şablonları</span>
+            </div>
+            <div class="preset-templates">
+              <button type="button" class="tpl-chip" onclick="ImageResizerTool.applyTemplate(413, 531, 'cover', this)">
+                <strong>ÖSYM / Biyometrik</strong>
+                <span>413 × 531 px</span>
+              </button>
+              <button type="button" class="tpl-chip" onclick="ImageResizerTool.applyTemplate(600, 750, 'cover', this)">
+                <strong>Standart Vesikalık</strong>
+                <span>600 × 750 px</span>
+              </button>
+              <button type="button" class="tpl-chip" onclick="ImageResizerTool.applyTemplate(600, 600, 'cover', this)">
+                <strong>Pasaport / Vize</strong>
+                <span>600 × 600 px</span>
+              </button>
+              <button type="button" class="tpl-chip" onclick="ImageResizerTool.applyTemplate(1080, 1080, 'cover', this)">
+                <strong>Instagram Kare</strong>
+                <span>1080 × 1080 px</span>
+              </button>
+              <button type="button" class="tpl-chip" onclick="ImageResizerTool.applyTemplate(1080, 1920, 'cover', this)">
+                <strong>Story / TikTok</strong>
+                <span>1080 × 1920 px</span>
+              </button>
+              <button type="button" class="tpl-chip" onclick="ImageResizerTool.applyTemplate(1280, 720, 'cover', this)">
+                <strong>YouTube Kapak</strong>
+                <span>1280 × 720 px</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <div class="dim-inputs-row">
+              <div class="dim-field">
+                <span>Genişlik (px)</span>
+                <input type="number" id="targetWidth" class="apple-num-input" min="16" max="10000" value="800" oninput="ImageResizerTool.onWidthInput(this.value)" />
+              </div>
+
+              <button type="button" class="ratio-lock-btn locked" id="ratioLockBtn" title="En-Boy Oranını Kilitle" onclick="ImageResizerTool.toggleRatioLock()">
+                🔗
+              </button>
+
+              <div class="dim-field">
+                <span>Yükseklik (px)</span>
+                <input type="number" id="targetHeight" class="apple-num-input" min="16" max="10000" value="600" oninput="ImageResizerTool.onHeightInput(this.value)" />
+              </div>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">
+              <span>Sığdırma Davranışı</span>
+            </div>
+            <select id="fitModeSelect" class="apple-select-sm" onchange="ImageResizerTool.reprocessAll()">
+              <option value="stretch">Tam Ölçüye Uyarla (Orantılı / Esnek)</option>
+              <option value="cover">Ortalayarak Kırp (Taşmadan Doldur)</option>
+              <option value="contain">Kesmeden Sığdır (Beyaz Kenar Boşluğu)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="percentModeControls" style="display: none;">
+          <div class="control-group">
+            <div class="control-label">
+              <span>Ölçekleme Oranı</span>
+              <span class="control-value" id="percentValLabel">%50</span>
+            </div>
+            <input type="range" id="percentSlider" class="apple-range" min="10" max="200" step="5" value="50" oninput="ImageResizerTool.onPercentSlider(this.value)" />
+          </div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <span>Döndürme & Yansıtma</span>
+          </div>
+          <div class="transform-row">
+            <button type="button" class="transform-btn" onclick="ImageResizerTool.rotateAll(90)">↻ 90° Döndür</button>
+            <button type="button" class="transform-btn" onclick="ImageResizerTool.flipAll('h')">⇄ Yatay Çevir</button>
+            <button type="button" class="transform-btn" onclick="ImageResizerTool.flipAll('v')">⇅ Dikey Çevir</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <span>Çıktı Formatı</span>
+          </div>
+          <select id="resizerFormat" class="apple-select-sm" onchange="ImageResizerTool.reprocessAll()">
+            <option value="image/jpeg">JPG (Yüksek Uyumluluk)</option>
+            <option value="image/png">PNG (Kayıpsız / Şeffaf)</option>
+            <option value="image/webp">WEBP (Hafif Web Görseli)</option>
+          </select>
+        </div>
+
+        <button type="button" class="primary-action-btn" id="applyResizeBtn" disabled onclick="ImageResizerTool.reprocessAll()">
+          Ölçüleri Uygula
+        </button>
+
+        <button type="button" class="secondary-action-btn" onclick="document.getElementById('fileInput').click()">
+          + Daha Fazla Görsel Ekle
+        </button>
+      </aside>
+
+      <section class="drop-area-card" aria-label="Dosya Yükleme ve Sonuçlar">
+        <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/bmp" multiple hidden />
+
+        <div class="dropzone" id="dropzone" onclick="document.getElementById('fileInput').click()">
+          <div class="dropzone-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <path d="M9 3v18M3 9h18"/>
+            </svg>
+          </div>
+          <h2>Boyutlandırılacak görselleri sürükleyin veya seçin</h2>
+          <p>Tekli veya toplu fotoğraflarınızı aynı anda seçip belirlediğiniz piksel ölçüsüne getirebilirsiniz.</p>
+          <span class="select-files-pill">Fotoğraf Seç</span>
+        </div>
+
+        <div class="results-toolbar" id="resultsToolbar">
+          <div class="results-summary" id="resultsSummary">0 görsel hazır</div>
+          <div class="toolbar-actions">
+            <button type="button" class="mini-pill-btn red" onclick="ImageResizerTool.downloadZip()">ZIP Olarak İndir</button>
+            <button type="button" class="mini-pill-btn" onclick="ImageResizerTool.clearAll()">Temizle</button>
+          </div>
+        </div>
+
+        <div class="file-list" id="fileList"></div>
+      </section>
+    </div>
+
+    <article class="seo-info-card">
+      <h2>Vesikalık ve Sosyal Medya Fotoğraf Ölçüleri</h2>
+      <p>
+        Resmi kurum başvurularında (ÖSYM, e-Devlet, pasaport ve ehliyet randevuları) biyometrik fotoğrafların genellikle <strong>35×45 mm</strong> oranında yani <strong>413×531 piksel</strong> veya <strong>600×750 piksel</strong> çözünürlüğünde olması istenir.
+      </p>
+      <p>
+        ŞipşakOlsun Fotoğraf Boyutlandırıcı ile hazır şablonlardan birini seçtiğinizde "Ortalayarak Kırp" modu görselinizi yüz oranını bozmadan hedef çerçeveye oturtur; "Kesmeden Sığdır" modu ise görselin tamamını koruyarak kenar boşluklarını beyaz zeminle tamamlar.
+      </p>
+    </article>
+  </main>
+
+  <footer id="site-footer"></footer>
+</div>
+
+<script src="https://unpkg.com/jszip@3.10.1/dist/jszip.min.js"></script>
+<script src="../../assets/js/app.js"></script>
+<script src="../../assets/js/tools/boyutlandirici.js"></script>
+</body>
+</html>
