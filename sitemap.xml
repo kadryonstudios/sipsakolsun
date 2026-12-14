@@ -61,14 +61,14 @@
 
   <!-- Görsel Araçları -->
   <url>
-    <loc>https://sipsakolsun.com.tr/araclar/gorsel/sikistirici.html</loc>
-    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/gorsel/sikistirici.html" />
+    <loc>https://sipsakolsun.com.tr/araclar/gorsel/kb-kucultucu.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/gorsel/kb-kucultucu.html" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://sipsakolsun.com.tr/assets/img/logo2.jpg</image:loc>
-      <image:title>Görsel Sıkıştırıcı &amp; KB Küçültücü — ŞipşakOlsun</image:title>
+      <image:title>Fotoğraf KB Küçültücü — ŞipşakOlsun</image:title>
     </image:image>
   </url>
 
@@ -98,8 +98,8 @@
 
   <!-- Finans & Hesaplama Araçları -->
   <url>
-    <loc>https://sipsakolsun.com.tr/araclar/finans/iban-dogrulama.html</loc>
-    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/finans/iban-dogrulama.html" />
+    <loc>https://sipsakolsun.com.tr/araclar/hizli/iban-dogrula.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/hizli/iban-dogrula.html" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -111,8 +111,8 @@
 
   <!-- Güvenlik & Yardımcı Araçlar -->
   <url>
-    <loc>https://sipsakolsun.com.tr/araclar/diger/qr-olusturucu.html</loc>
-    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/diger/qr-olusturucu.html" />
+    <loc>https://sipsakolsun.com.tr/araclar/hizli/qr-olusturucu.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/hizli/qr-olusturucu.html" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -123,8 +123,8 @@
   </url>
 
   <url>
-    <loc>https://sipsakolsun.com.tr/araclar/diger/sifre-olusturucu.html</loc>
-    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/diger/sifre-olusturucu.html" />
+    <loc>https://sipsakolsun.com.tr/araclar/hizli/sifre-olusturucu.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://sipsakolsun.com.tr/araclar/hizli/sifre-olusturucu.html" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>

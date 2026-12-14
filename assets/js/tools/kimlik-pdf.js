@@ -77,20 +77,26 @@ const IdPdfTool = (() => {
     if (state.front) {
       frontSlot.classList.add('has-file');
       const rendered = renderTransformedDataUrl(state.front, false);
-      document.getElementById('frontThumb').src = rendered.dataUrl;
+      const thumb = document.getElementById('frontThumb');
+      thumb.src = rendered.dataUrl;
+      thumb.hidden = false;
       frontBox.innerHTML = `<img src="${rendered.dataUrl}" class="${grayscale ? 'grayscale' : ''}" alt="Ön Yüz" />`;
     } else {
       frontSlot.classList.remove('has-file');
+      document.getElementById('frontThumb').hidden = true;
       frontBox.textContent = 'Ön Yüz';
     }
 
     if (state.back) {
       backSlot.classList.add('has-file');
       const rendered = renderTransformedDataUrl(state.back, false);
-      document.getElementById('backThumb').src = rendered.dataUrl;
+      const thumb = document.getElementById('backThumb');
+      thumb.src = rendered.dataUrl;
+      thumb.hidden = false;
       backBox.innerHTML = `<img src="${rendered.dataUrl}" class="${grayscale ? 'grayscale' : ''}" alt="Arka Yüz" />`;
     } else {
       backSlot.classList.remove('has-file');
+      document.getElementById('backThumb').hidden = true;
       backBox.textContent = 'Arka Yüz';
     }
 
