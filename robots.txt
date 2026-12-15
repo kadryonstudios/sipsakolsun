@@ -12,7 +12,6 @@ Allow: /assets/css/
 Allow: /assets/img/
 
 # Dahili uygulama betikleri ve ham veri klasörlerinin doğrudan indekslenmesini önle
-Disallow: /assets/js/tools/
 Disallow: /assets/data/
 Disallow: /.git/
 Disallow: /.github/

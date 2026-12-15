@@ -466,6 +466,7 @@ header.scrolled {
   background: var(--bg-page);
   border: 0.5px solid var(--border-subtle);
   color: var(--fg-secondary);
+  text-decoration: none;
   font-family: inherit;
   font-size: 0.78rem;
   font-weight: 600;
