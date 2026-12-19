@@ -17,96 +17,6 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   manifest.href = depth + "manifest.json";
 
-  let preloader = document.getElementById("sitePreloader");
-  if (!preloader) {
-    preloader = document.createElement("div");
-    preloader.className = "site-preloader";
-    preloader.id = "sitePreloader";
-    preloader.setAttribute("role", "status");
-    preloader.setAttribute("aria-label", "Sayfa yükleniyor");
-    preloader.innerHTML = `
-      <div class="loader-stage">
-        <div class="loader-white-orbit"></div>
-        <img src="${depth}assets/img/logo-fast.jpg" alt="ŞipşakOlsun" loading="eager" decoding="async" />
-      </div>
-      <div class="loader-progress">
-        <div class="loader-progress-bar" id="loaderProgressBar" style="transition: width 0.22s ease;"></div>
-      </div>
-    `;
-    document.body.prepend(preloader);
-  }
-  document.body.classList.add("is-loading");
-
-  const startedAt = performance.now();
-  let imageReady = false;
-  const preloaderImage = preloader.querySelector(".loader-stage img");
-  const waitForImage = (img) => new Promise(resolve => {
-    if (!img) {
-      resolve();
-      return;
-    }
-
-    img.addEventListener("error", () => {
-      img.classList.add("is-broken");
-      resolve();
-    }, { once: true });
-
-    if (typeof img.decode === "function") {
-      img.decode().then(resolve).catch(() => {
-        img.classList.add("is-broken");
-        resolve();
-      });
-      return;
-    }
-
-    if (img.complete) {
-      resolve();
-      return;
-    }
-
-    img.addEventListener("load", resolve, { once: true });
-    img.addEventListener("error", resolve, { once: true });
-  });
-
-  const hidePreloader = () => {
-    if (preloader.classList.contains("hide")) return;
-    preloader.classList.add("hide");
-    document.body.classList.remove("is-loading");
-    document.body.classList.add("site-ready");
-
-    document.querySelectorAll(".apple-card").forEach((card, i) => {
-      card.style.animationDelay = `${0.04 + i * 0.025}s`;
-    });
-
-    setTimeout(() => preloader.remove(), 820);
-  };
-
-  const finishPreloader = () => {
-    const elapsed = performance.now() - startedAt;
-    const remaining = Math.max(0, 500 - elapsed);
-    setTimeout(hidePreloader, remaining);
-  };
-
-  requestAnimationFrame(() => {
-    const bar = document.getElementById("loaderProgressBar");
-    if (bar) bar.style.width = "100%";
-  });
-
-  waitForImage(preloaderImage).then(() => {
-    imageReady = true;
-    finishPreloader();
-  });
-
-  setTimeout(() => {
-    if (!imageReady) finishPreloader();
-  }, 2200);
-
-  window.addEventListener("pageshow", () => {
-    if (!document.body.classList.contains("is-loading") && !document.body.classList.contains("site-ready")) {
-      finishPreloader();
-    }
-  }, { once: true });
-
   const headerEl = document.getElementById("site-header");
   if (headerEl) {
     headerEl.innerHTML = `
@@ -118,7 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </nav>
 
         <a href="${depth}index.html" class="center-logo-orb" aria-label="ŞipşakOlsun Ana Sayfa">
-          <img src="${depth}assets/img/logo-fast.jpg" alt="ŞipşakOlsun" loading="eager" decoding="async" />
+          <img src="${depth}assets/img/logo-fast.jpg" alt="ŞipşakOlsun" loading="lazy" decoding="async" fetchpriority="low" />
         </a>
 
         <nav class="nav-group-right">
