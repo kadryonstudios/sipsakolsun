@@ -1,0 +1,228 @@
+.new-tool-page {
+  max-width: 1160px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 34px 24px 80px;
+}
+
+.new-tool-hero,
+.new-tool-panel,
+.new-tool-copy {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.new-tool-hero {
+  padding: 34px 38px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-md);
+}
+
+.new-tool-hero h1 {
+  font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  margin-bottom: 10px;
+}
+
+.new-tool-hero p,
+.new-tool-copy p {
+  color: var(--fg-secondary);
+  line-height: 1.65;
+}
+
+.new-tool-panel {
+  padding: 28px;
+  margin-bottom: 18px;
+}
+
+.new-tool-panel h2,
+.new-tool-copy h2 {
+  font-size: 1.16rem;
+  margin-bottom: 14px;
+}
+
+.new-tool-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.new-tool-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.new-tool-field input,
+.new-tool-field select,
+.new-tool-field textarea,
+.new-tool-input,
+.new-tool-textarea {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  background: var(--bg-page);
+  color: var(--fg-primary);
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+.new-tool-field textarea,
+.new-tool-textarea {
+  min-height: 180px;
+  resize: vertical;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.new-tool-field input:focus,
+.new-tool-field select:focus,
+.new-tool-field textarea:focus,
+.new-tool-input:focus,
+.new-tool-textarea:focus {
+  border-color: var(--red);
+  background: #fff;
+  box-shadow: 0 0 0 3px var(--red-tint);
+}
+
+.new-tool-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.new-tool-btn {
+  border: 0;
+  border-radius: 11px;
+  padding: 11px 17px;
+  background: var(--red);
+  color: #fff;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.new-tool-btn.secondary {
+  color: var(--fg-primary);
+  background: var(--bg-page);
+  border: 0.5px solid var(--border-strong);
+}
+
+.new-tool-btn:hover {
+  filter: brightness(0.94);
+}
+
+.new-tool-status {
+  margin-top: 12px;
+  min-height: 1.4em;
+  color: var(--fg-secondary);
+  font-size: 0.88rem;
+}
+
+.new-tool-result {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  color: var(--fg-primary);
+}
+
+.new-tool-copy {
+  padding: 25px 28px;
+  margin-top: 18px;
+}
+
+.new-tool-copy h2:not(:first-child) {
+  margin-top: 20px;
+}
+
+.new-tool-drop {
+  display: block;
+  border: 1.5px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 28px 18px;
+  text-align: center;
+  background: var(--bg-page);
+  cursor: pointer;
+}
+
+.new-tool-drop.drag-over {
+  background: var(--red-tint);
+  border-color: var(--red);
+}
+
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 10px;
+}
+
+.palette-swatch {
+  min-height: 84px;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: flex-end;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.safe-preview {
+  position: relative;
+  width: min(100%, 360px);
+  aspect-ratio: 9 / 16;
+  margin: 18px auto 0;
+  overflow: hidden;
+  background: #181818;
+  border-radius: 16px;
+}
+
+.safe-preview > img,
+.safe-preview > video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.safe-mask {
+  position: absolute;
+  inset: 0;
+  color: #fff;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.safe-top,
+.safe-side,
+.safe-bottom {
+  position: absolute;
+  background: rgba(15, 15, 15, 0.72);
+  padding: 8px;
+}
+
+.safe-top { top: 0; left: 0; right: 0; text-align: center; }
+.safe-side { right: 5px; bottom: 23%; display: grid; gap: 15px; text-align: center; }
+.safe-bottom { left: 0; right: 0; bottom: 0; min-height: 22%; }
+
+.new-tool-error {
+  color: #b81422;
+}
+
+@media (max-width: 768px) {
+  .new-tool-page { padding: 20px 16px 40px; }
+  .new-tool-hero { padding: 25px 20px; }
+  .new-tool-panel { padding: 20px; }
+  .new-tool-copy { padding: 22px 20px; }
+}

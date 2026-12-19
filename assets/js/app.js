@@ -166,7 +166,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="sheet-handle"></div>
       <div class="sheet-title">Hızlı Geçiş & Kurumsal</div>
       <div class="sheet-list">
-        <a href="${depth}index.html" class="sheet-link"><span>Tüm Araçlar (9)</span><span>›</span></a>
+        <a href="${depth}index.html" class="sheet-link"><span>Tüm Araçlar (19)</span><span>›</span></a>
         <a href="${depth}araclar/gorsel/format-donusturucu.html" class="sheet-link"><span>Görsel Format Dönüştürücü</span><span>›</span></a>
         <a href="${depth}araclar/hizli/qr-olusturucu.html" class="sheet-link"><span>Anında QR Kod Üretici</span><span>›</span></a>
         <a href="${depth}araclar/hizli/iban-dogrula.html" class="sheet-link"><span>IBAN Doğrulama & Banka Bulucu</span><span>›</span></a>

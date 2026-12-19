@@ -88,13 +88,23 @@
           "PDF Birleştirme ve Sayfa Ayırma",
           "Süresiz QR Kod Oluşturma",
           "TR IBAN Doğrulama ve Banka Bulucu",
-          "Kriptografik Güçlü Şifre Üretici"
+          "Kriptografik Güçlü Şifre Üretici",
+          "EXIF ve GPS Metaveri Temizleyici",
+          "Görselden Renk Paleti Çıkarıcı",
+          "JSON CSV XML Düzenleyici",
+          "Base64 URL JWT Çözücü",
+          "TikTok Reels Güvenli Alan Önizleyici",
+          "Yaş ve Doğum Günü Hesaplayıcı",
+          "Veri Hız ve Tasarım Birim Dönüştürücü",
+          "Türkçe Mock Test Verisi Üretici",
+          "SVG Temizleyici",
+          "Komisyon ve Kâr Zarar Hesaplayıcı"
         ]
       },
       {
         "@type": "ItemList",
         "name": "ŞipşakOlsun Ücretsiz Araçlar Listesi",
-        "numberOfItems": 9,
+        "numberOfItems": 19,
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Fotoğraf KB Küçültücü", "url": "https://sipsakolsun.com.tr/araclar/gorsel/kb-kucultucu.html" },
           { "@type": "ListItem", "position": 2, "name": "Önlü-Arkalı Kimlik Tek PDF", "url": "https://sipsakolsun.com.tr/araclar/pdf/kimlik-pdf.html" },
@@ -104,7 +114,17 @@
           { "@type": "ListItem", "position": 6, "name": "PDF Sayfa Ayırıcı", "url": "https://sipsakolsun.com.tr/araclar/pdf/pdf-bol.html" },
           { "@type": "ListItem", "position": 7, "name": "Anında QR Kod Üretici", "url": "https://sipsakolsun.com.tr/araclar/hizli/qr-olusturucu.html" },
           { "@type": "ListItem", "position": 8, "name": "IBAN Doğrulama ve Banka Bulucu", "url": "https://sipsakolsun.com.tr/araclar/hizli/iban-dogrula.html" },
-          { "@type": "ListItem", "position": 9, "name": "Güçlü Şifre Oluşturucu", "url": "https://sipsakolsun.com.tr/araclar/hizli/sifre-olusturucu.html" }
+          { "@type": "ListItem", "position": 9, "name": "Güçlü Şifre Oluşturucu", "url": "https://sipsakolsun.com.tr/araclar/hizli/sifre-olusturucu.html" },
+          { "@type": "ListItem", "position": 10, "name": "EXIF ve Konum Verisi Temizleyici", "url": "https://sipsakolsun.com.tr/araclar/gorsel/exif-temizleyici.html" },
+          { "@type": "ListItem", "position": 11, "name": "Renk Paleti Çıkarıcı", "url": "https://sipsakolsun.com.tr/araclar/gorsel/renk-paleti-cikarici.html" },
+          { "@type": "ListItem", "position": 12, "name": "JSON CSV XML Aracı", "url": "https://sipsakolsun.com.tr/araclar/hizli/json-csv-araci.html" },
+          { "@type": "ListItem", "position": 13, "name": "Base64 URL JWT Çözücü", "url": "https://sipsakolsun.com.tr/araclar/hizli/kodlama-cozucu.html" },
+          { "@type": "ListItem", "position": 14, "name": "TikTok Reels Safe Zone Önizleyici", "url": "https://sipsakolsun.com.tr/araclar/gorsel/safe-zone-onizleyici.html" },
+          { "@type": "ListItem", "position": 15, "name": "Yaş Hesaplayıcı", "url": "https://sipsakolsun.com.tr/araclar/hizli/yas-hesaplayici.html" },
+          { "@type": "ListItem", "position": 16, "name": "Birim Dönüştürücü", "url": "https://sipsakolsun.com.tr/araclar/hizli/birim-donusturucu.html" },
+          { "@type": "ListItem", "position": 17, "name": "Test Verisi Üretici", "url": "https://sipsakolsun.com.tr/araclar/hizli/test-verisi-uretici.html" },
+          { "@type": "ListItem", "position": 18, "name": "SVG Temizleyici", "url": "https://sipsakolsun.com.tr/araclar/gorsel/svg-temizleyici.html" },
+          { "@type": "ListItem", "position": 19, "name": "Kâr Zarar Hesaplayıcı", "url": "https://sipsakolsun.com.tr/araclar/hizli/kar-zarar-hesaplayici.html" }
         ]
       },
       {
@@ -199,8 +219,9 @@
         <button type="button" role="tab" class="seg-btn" onclick="setCategory('gorsel', this)">Görsel</button>
         <button type="button" role="tab" class="seg-btn" onclick="setCategory('pdf', this)">PDF & Belge</button>
         <button type="button" role="tab" class="seg-btn" onclick="setCategory('hizli', this)">Hızlı Araçlar</button>
+        <button type="button" role="tab" class="seg-btn" onclick="setCategory('hesaplama', this)">Hesaplama</button>
       </div>
-      <span class="active-badge" id="visibleCount" aria-live="polite">9 araç hazır</span>
+        <span class="active-badge" id="visibleCount" aria-live="polite">19 araç hazır</span>
     </div>
 
     <!-- APPLE BENTO ARAÇ KARTLARI -->
@@ -384,6 +405,37 @@
           <span class="chevron" aria-hidden="true">›</span>
         </div>
       </a>
+
+      <a href="araclar/gorsel/exif-temizleyici.html" class="apple-card" data-id="exif-temizleyici" data-title="EXIF Temizleyici" data-cat="gorsel" data-keys="exif gps konum kamera metadata fotoğraf gizlilik">
+        <div><div class="card-header-row"><div class="ios-app-icon" aria-hidden="true">⌖</div><div class="card-right-meta"><span class="card-chip">Görsel • Gizlilik</span><button type="button" class="fav-star-btn" onclick="togglePin(event, 'exif-temizleyici')" aria-label="EXIF Temizleyiciyi Sabitle">★</button></div></div><h2>EXIF / Konum Verisi Temizleyici</h2><p>Fotoğrafları yeniden çizerek GPS, kamera ve tarih metaverilerini kaldırır.</p></div><div class="card-footer-action"><span>Aracı Aç</span><span class="chevron" aria-hidden="true">›</span></div>
+      </a>
+      <a href="araclar/gorsel/renk-paleti-cikarici.html" class="apple-card" data-id="renk-paleti-cikarici" data-title="Renk Paleti Çıkarıcı" data-cat="gorsel" data-keys="renk paleti hex rgb css görsel renk kodu">
+        <div><div class="card-header-row"><div class="ios-app-icon" aria-hidden="true">◉</div><div class="card-right-meta"><span class="card-chip">Görsel • Renk</span><button type="button" class="fav-star-btn" onclick="togglePin(event, 'renk-paleti-cikarici')" aria-label="Renk Paleti Çıkarıcıyı Sabitle">★</button></div></div><h2>Renk Paleti & HEX/RGB Çıkarıcı</h2><p>Görselden baskın renkleri bulup HEX, RGB ve CSS değişkeni olarak alın.</p></div><div class="card-footer-action"><span>Aracı Aç</span><span class="chevron" aria-hidden="true">›</span></div>
+      </a>
+      <a href="araclar/gorsel/safe-zone-onizleyici.html" class="apple-card" data-id="safe-zone-onizleyici" data-title="Safe Zone Önizleyici" data-cat="gorsel" data-keys="tiktok reels instagram 9:16 güvenli alan video görsel">
+        <div><div class="card-header-row"><div class="ios-app-icon" aria-hidden="true">▯</div><div class="card-right-meta"><span class="card-chip">Görsel • Sosyal</span><button type="button" class="fav-star-btn" onclick="togglePin(event, 'safe-zone-onizleyici')" aria-label="Safe Zone Önizleyiciyi Sabitle">★</button></div></div><h2>TikTok / Reels Güvenli Alan</h2><p>Dikey görsel ve videoları sosyal ağ arayüzüyle önizleyin.</p></div><div class="card-footer-action"><span>Aracı Aç</span><span class="chevron" aria-hidden="true">›</span></div>
+      </a>
+      <a href="araclar/gorsel/svg-temizleyici.html" class="apple-card" data-id="svg-temizleyici" data-title="SVG Temizleyici" data-cat="gorsel" data-keys="svg temizleme küçültme metadata yorum optimize">
+        <div><div class="card-header-row"><div class="ios-app-icon" aria-hidden="true">◇</div><div class="card-right-meta"><span class="card-chip">Görsel • SVG</span><button type="button" class="fav-star-btn" onclick="togglePin(event, 'svg-temizleyici')" aria-label="SVG Temizleyiciyi Sabitle">★</button></div></div><h2>SVG Temizleyici & Boyut Küçültücü</h2><p>SVG kodunu optimize edin, güvenli biçimde önizleyip indirin.</p></div><div class="card-footer-action"><span>Aracı Aç</span><span class="chevron" aria-hidden="true">›</span></div>
+      </a>
+      <a href="araclar/hizli/json-csv-araci.html" class="apple-card" data-id="json-csv-araci" data-title="JSON CSV XML Aracı" data-cat="hizli" data-keys="json csv xml beautify minify doğrulama geliştirici">
+        <div><div class="card-header-row"><div class="ios-app-icon" aria-hidden="true">{ }</div><div class="card-right-meta"><span class="card-chip">Yardımcı • Veri</span><button type="button" class="fav-star-btn" onclick="togglePin(event, 'json-csv-araci')" aria-label="JSON CSV XML Aracını Sabitle">★</button></div></div><h2>JSON / CSV / XML Aracı</h2><p>JSON biçimlendirin, CSV'ye dönüştürün ve XML'i doğrulayın.</p></div><div class="card-footer-action"><span>Aracı Aç</span><span class="chevron" aria-hidden="true">›</span></div>
+      </a>
+      <a href="araclar/hizli/kodlama-cozucu.html" class="apple-card" data-id="kodlama-cozucu" data-title="Base64 URL JWT Çözücü" data-cat="hizli" data-keys="base64 url jwt encode decode token json">
+        <div><div class="card-header-row"><div class="ios-app-icon" aria-hidden="true">⌘</div><div class="card-right-meta"><span class="card-chip">Yardımcı • Kodlama</span><button type="button" class="fav-star-btn" onclick="togglePin(event, 'kodlama-cozucu')" aria-label="Kodlama Çözücüyü Sabitle">★</button></div></div><h2>Base64 / URL / JWT Çözücü</h2><p>Metin kodlayın, çözün ve JWT içeriğini okunabilir görüntüleyin.</p></div><div class="card-footer-action"><span>Aracı Aç</span><span class="chevron" aria-hidden="true">›</span></div>
+      </a>
+      <a href="araclar/hizli/test-verisi-uretici.html" class="apple-card" data-id="test-verisi-uretici" data-title="Test Verisi Üretici" data-cat="hizli" data-keys="mock data test verisi json türkçe sahte uuid">
+        <div><div class="card-header-row"><div class="ios-app-icon" aria-hidden="true">✳</div><div class="card-right-meta"><span class="card-chip">Yardımcı • Test</span><button type="button" class="fav-star-btn" onclick="togglePin(event, 'test-verisi-uretici')" aria-label="Test Verisi Üreticiyi Sabitle">★</button></div></div><h2>Örnek Test Verisi Üretici</h2><p>Test için sahte Türkçe kişileri JSON olarak üretin ve indirin.</p></div><div class="card-footer-action"><span>Aracı Aç</span><span class="chevron" aria-hidden="true">›</span></div>
+      </a>
+      <a href="araclar/hizli/yas-hesaplayici.html" class="apple-card" data-id="yas-hesaplayici" data-title="Yaş Hesaplayıcı" data-cat="hesaplama" data-keys="yaş hesaplama doğum günü burç kalan gün">
+        <div><div class="card-header-row"><div class="ios-app-icon" aria-hidden="true">⌁</div><div class="card-right-meta"><span class="card-chip">Hesaplama • Yaş</span><button type="button" class="fav-star-btn" onclick="togglePin(event, 'yas-hesaplayici')" aria-label="Yaş Hesaplayıcıyı Sabitle">★</button></div></div><h2>Yaş ve Doğum Günü Hesaplayıcı</h2><p>Tam yaşı, yaşanılan günleri, burcu ve doğum gününe kalan süreyi bulun.</p></div><div class="card-footer-action"><span>Aracı Aç</span><span class="chevron" aria-hidden="true">›</span></div>
+      </a>
+      <a href="araclar/hizli/birim-donusturucu.html" class="apple-card" data-id="birim-donusturucu" data-title="Birim Dönüştürücü" data-cat="hesaplama" data-keys="byte kb mb gb tb km/h mph m/s px rem em cm">
+        <div><div class="card-header-row"><div class="ios-app-icon" aria-hidden="true">⇄</div><div class="card-right-meta"><span class="card-chip">Hesaplama • Birim</span><button type="button" class="fav-star-btn" onclick="togglePin(event, 'birim-donusturucu')" aria-label="Birim Dönüştürücüyü Sabitle">★</button></div></div><h2>Veri, Hız & Tasarım Birim Dönüştürücü</h2><p>Veri büyüklüğü, hız ve CSS ölçü birimlerini anında dönüştürün.</p></div><div class="card-footer-action"><span>Aracı Aç</span><span class="chevron" aria-hidden="true">›</span></div>
+      </a>
+      <a href="araclar/hizli/kar-zarar-hesaplayici.html" class="apple-card" data-id="kar-zarar-hesaplayici" data-title="Kâr Zarar Hesaplayıcı" data-cat="hesaplama" data-keys="komisyon kâr zarar satış alış kargo başa baş fiyat">
+        <div><div class="card-header-row"><div class="ios-app-icon" aria-hidden="true">₺</div><div class="card-right-meta"><span class="card-chip">Hesaplama • Finans</span><button type="button" class="fav-star-btn" onclick="togglePin(event, 'kar-zarar-hesaplayici')" aria-label="Kâr Zarar Hesaplayıcıyı Sabitle">★</button></div></div><h2>Komisyon & Kâr-Zarar Hesaplayıcı</h2><p>Masraf ve komisyon kesintisi sonrası net kârı ve başa baş fiyatını bulun.</p></div><div class="card-footer-action"><span>Aracı Aç</span><span class="chevron" aria-hidden="true">›</span></div>
+      </a>
     </section>
 
     <!-- EMPTY STATE (SONUÇ BULUNAMADI) -->
@@ -447,6 +499,7 @@
           Görsel format dönüştürücü; JPG, PNG, WebP ve diğer desteklenen dosya türlerini cihazınızda dönüştürür.
           PDF birleştirici çoklu belgeleri tek dosyada toplarken PDF sayfa ayırıcı seçili sayfaları yeni PDF veya ZIP olarak çıkarır.
           QR kod oluşturucu, IBAN doğrulayıcı ve parola oluşturucu gibi hızlı araçlar da aynı tarayıcı içi gizlilik yaklaşımını kullanır.
+          EXIF temizleyici, renk paleti çıkarıcı, JSON/CSV aracı, Base64/JWT çözücü, SVG iyileştirici ve hesaplayıcılar da bu ücretsiz araç kataloğuna dahildir.
         </p>
         <p>
           Tüm işlemler mümkün olduğu sürece cihazınızın tarayıcısında gerçekleşir. Dosyanız veya kişisel içeriğiniz bir sunucuya yüklenmez,
@@ -466,6 +519,16 @@
         <a class="quick-tag" href="araclar/hizli/qr-olusturucu.html">QR Kod Oluştur</a>
         <a class="quick-tag" href="araclar/hizli/iban-dogrula.html">IBAN Doğrula</a>
         <a class="quick-tag" href="araclar/hizli/sifre-olusturucu.html">Şifre Oluştur</a>
+        <a class="quick-tag" href="araclar/gorsel/exif-temizleyici.html">EXIF Temizle</a>
+        <a class="quick-tag" href="araclar/gorsel/renk-paleti-cikarici.html">Renk Paleti Çıkar</a>
+        <a class="quick-tag" href="araclar/hizli/json-csv-araci.html">JSON / CSV</a>
+        <a class="quick-tag" href="araclar/hizli/kodlama-cozucu.html">Base64 / JWT</a>
+        <a class="quick-tag" href="araclar/gorsel/safe-zone-onizleyici.html">Safe Zone</a>
+        <a class="quick-tag" href="araclar/hizli/yas-hesaplayici.html">Yaş Hesapla</a>
+        <a class="quick-tag" href="araclar/hizli/birim-donusturucu.html">Birim Dönüştür</a>
+        <a class="quick-tag" href="araclar/hizli/test-verisi-uretici.html">Test Verisi Üret</a>
+        <a class="quick-tag" href="araclar/gorsel/svg-temizleyici.html">SVG Temizle</a>
+        <a class="quick-tag" href="araclar/hizli/kar-zarar-hesaplayici.html">Kâr-Zarar Hesapla</a>
       </nav>
     </section>
   </main>
@@ -473,7 +536,7 @@
   <footer id="site-footer"></footer>
 </div>
 
-<script src="assets/js/app.js"></script>
+<script defer src="assets/js/app.js"></script>
 <script>
   let currentCat = 'all';
   const PIN_KEY = 'sipsak_pinned_tools';
