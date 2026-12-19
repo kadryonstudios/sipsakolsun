@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
     favicon.rel = "icon";
     document.head.appendChild(favicon);
   }
-  favicon.href = depth + "assets/img/logo.jpg";
+  favicon.href = depth + "assets/img/logo-fast.jpg";
 
   let manifest = document.querySelector("link[rel='manifest']");
   if (!manifest) {
@@ -17,31 +17,29 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   manifest.href = depth + "manifest.json";
 
-  const preloader = document.createElement("div");
-  preloader.className = "site-preloader";
-  preloader.id = "sitePreloader";
-  preloader.setAttribute("role", "status");
-  preloader.setAttribute("aria-label", "Sayfa yükleniyor");
-  preloader.innerHTML = `
-    <div class="loader-stage">
-      <div class="loader-white-orbit"></div>
-      <img src="${depth}assets/img/logo.jpg" alt="ŞipşakOlsun" loading="eager" decoding="sync" />
-    </div>
-    <div class="loader-progress">
-      <div class="loader-progress-bar" id="loaderProgressBar" style="transition: width 0.22s ease;"></div>
-    </div>
-  `;
-  document.body.prepend(preloader);
+  let preloader = document.getElementById("sitePreloader");
+  if (!preloader) {
+    preloader = document.createElement("div");
+    preloader.className = "site-preloader";
+    preloader.id = "sitePreloader";
+    preloader.setAttribute("role", "status");
+    preloader.setAttribute("aria-label", "Sayfa yükleniyor");
+    preloader.innerHTML = `
+      <div class="loader-stage">
+        <div class="loader-white-orbit"></div>
+        <img src="${depth}assets/img/logo-fast.jpg" alt="ŞipşakOlsun" loading="eager" decoding="async" />
+      </div>
+      <div class="loader-progress">
+        <div class="loader-progress-bar" id="loaderProgressBar" style="transition: width 0.22s ease;"></div>
+      </div>
+    `;
+    document.body.prepend(preloader);
+  }
   document.body.classList.add("is-loading");
 
   const startedAt = performance.now();
   let imageReady = false;
   const preloaderImage = preloader.querySelector(".loader-stage img");
-  const keyImages = Array.from(document.querySelectorAll("img[src][loading='eager'], img[fetchpriority='high']")).filter(img => img !== preloaderImage);
-  if (preloaderImage) {
-    keyImages.unshift(preloaderImage);
-  }
-
   const waitForImage = (img) => new Promise(resolve => {
     if (!img) {
       resolve();
@@ -94,7 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (bar) bar.style.width = "100%";
   });
 
-  Promise.all(Array.from(new Set(keyImages)).map(waitForImage)).then(() => {
+  waitForImage(preloaderImage).then(() => {
     imageReady = true;
     finishPreloader();
   });
@@ -120,7 +118,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </nav>
 
         <a href="${depth}index.html" class="center-logo-orb" aria-label="ŞipşakOlsun Ana Sayfa">
-          <img src="${depth}assets/img/logo.jpg" alt="ŞipşakOlsun" loading="eager" decoding="sync" />
+          <img src="${depth}assets/img/logo-fast.jpg" alt="ŞipşakOlsun" loading="eager" decoding="async" />
         </a>
 
         <nav class="nav-group-right">
@@ -204,7 +202,7 @@ document.addEventListener("DOMContentLoaded", () => {
     footerEl.innerHTML = `
       <div class="footer-wrap">
         <div class="footer-brand">
-          <img src="${depth}assets/img/logo.jpg" alt="ŞipşakOlsun" loading="lazy" />
+          <img src="${depth}assets/img/logo-fast.jpg" alt="ŞipşakOlsun" loading="lazy" decoding="async" />
           <span>© 2026 ŞipşakOlsun (sipsakolsun.com.tr) — İstemci taraflı güvenli dosya işleme altyapısı.</span>
         </div>
         <div class="footer-links">

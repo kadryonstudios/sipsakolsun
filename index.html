@@ -23,8 +23,8 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="icon" type="image/jpeg" href="assets/img/logo.jpg" />
-  <link rel="apple-touch-icon" href="assets/img/logo.jpg" />
+  <link rel="icon" type="image/jpeg" href="assets/img/logo-fast.jpg" />
+  <link rel="apple-touch-icon" href="assets/img/logo-fast.jpg" />
 
   <!-- OPEN GRAPH (WHATSAPP, FACEBOOK, LINKEDIN PAYLAŞIM KARTI) -->
   <meta property="og:type" content="website" />
@@ -46,10 +46,8 @@
   <meta name="twitter:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
 
   <!-- PERFORMANS & FONT PRECONNECT -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" href="assets/img/logo.jpg" as="image" type="image/jpeg" fetchpriority="high" />
-  <link rel="preload" href="assets/img/logo2.jpg" as="image" type="image/jpeg" fetchpriority="high" />
+  <link rel="preload" href="assets/img/logo-fast.jpg" as="image" type="image/jpeg" fetchpriority="high" />
+  <link rel="preload" href="assets/img/logo2-fast.jpg" as="image" type="image/jpeg" fetchpriority="high" />
   <link rel="stylesheet" href="assets/css/main.css" />
 
   <!-- SCHEMA.ORG YAPISAL VERİLER (GOOGLE RICH SNIPPETS) -->
@@ -162,7 +160,16 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9990567255862875"
      crossorigin="anonymous"></script>
 </head>
-<body>
+<body class="is-loading">
+<div class="site-preloader" id="sitePreloader" role="status" aria-label="Sayfa yükleniyor">
+  <div class="loader-stage">
+    <div class="loader-white-orbit"></div>
+    <img src="assets/img/logo-fast.jpg" alt="ŞipşakOlsun" loading="eager" decoding="async" />
+  </div>
+  <div class="loader-progress">
+    <div class="loader-progress-bar" id="loaderProgressBar" style="transition: width 0.22s ease;"></div>
+  </div>
+</div>
 
 <div class="ambient-bg" aria-hidden="true"></div>
 
@@ -198,7 +205,7 @@
 
       <!-- Sağ Taraf: 16:9 Tam Boyut Marka Vitrini -->
       <div class="hero-showcase">
-        <img src="assets/img/logo2.jpg" alt="ŞipşakOlsun — Tarayıcı İçi Ücretsiz Dosya ve PDF Araçları" width="1280" height="720" fetchpriority="high" />
+        <img src="assets/img/logo2-fast.jpg" alt="ŞipşakOlsun — Tarayıcı İçi Ücretsiz Dosya ve PDF Araçları" width="1360" height="765" fetchpriority="high" />
       </div>
     </div>
   </section>

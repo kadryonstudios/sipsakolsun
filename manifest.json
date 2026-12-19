@@ -9,8 +9,8 @@
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "assets/img/logo.jpg",
-      "sizes": "1024x1024",
+      "src": "assets/img/logo-fast.jpg",
+      "sizes": "512x512",
       "type": "image/jpeg",
       "purpose": "any maskable"
     }
