@@ -48,7 +48,7 @@
   <!-- PERFORMANS & FONT PRECONNECT -->
   <link rel="preload" href="assets/img/logo-fast.jpg" as="image" type="image/jpeg" fetchpriority="high" />
   <link rel="preload" href="assets/img/logo2-fast.jpg" as="image" type="image/jpeg" fetchpriority="high" />
-  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/main.css?v=20261219" />
 
   <!-- SCHEMA.ORG YAPISAL VERİLER (GOOGLE RICH SNIPPETS) -->
   <script type="application/ld+json">
@@ -170,6 +170,21 @@
     <div class="loader-progress-bar" id="loaderProgressBar" style="transition: width 0.22s ease;"></div>
   </div>
 </div>
+<script>
+  requestAnimationFrame(function () {
+    var progressBar = document.getElementById("loaderProgressBar");
+    if (progressBar) progressBar.style.width = "100%";
+  });
+  window.setTimeout(function () {
+    var preloader = document.getElementById("sitePreloader");
+    if (!preloader || document.body.classList.contains("site-ready")) return;
+    preloader.classList.add("hide");
+    document.body.classList.remove("is-loading");
+    window.setTimeout(function () {
+      if (preloader.parentNode) preloader.remove();
+    }, 820);
+  }, 3000);
+</script>
 
 <div class="ambient-bg" aria-hidden="true"></div>
 
@@ -543,7 +558,7 @@
   <footer id="site-footer"></footer>
 </div>
 
-<script defer src="assets/js/app.js"></script>
+<script defer src="assets/js/app.js?v=20261219"></script>
 <script>
   let currentCat = 'all';
   const PIN_KEY = 'sipsak_pinned_tools';
