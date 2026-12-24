@@ -1,7 +1,8 @@
 document.addEventListener("DOMContentLoaded", () => {
   const path = window.location.pathname;
-  const depth = path.includes("/araclar/") ? "../../" : path.includes("/rehber/") ? "../" : "./";
-  const logoUrl = depth + "assets/img/logo-fast.jpg";
+  const fileDepth = path.includes("/araclar/") ? "../../" : path.includes("/rehber/") ? "../" : "./";
+  const siteRoot = window.location.protocol === "file:" ? fileDepth : "/";
+  const logoUrl = siteRoot + "assets/img/logo-fast.jpg";
 
   let favicon = document.querySelector("link[rel~='icon']");
   if (!favicon) {
@@ -9,7 +10,8 @@ document.addEventListener("DOMContentLoaded", () => {
     favicon.rel = "icon";
     document.head.appendChild(favicon);
   }
-  favicon.href = logoUrl;
+  favicon.type = "image/svg+xml";
+  favicon.href = siteRoot + "assets/img/favicon.svg";
 
   let manifest = document.querySelector("link[rel='manifest']");
   if (!manifest) {
@@ -17,27 +19,27 @@ document.addEventListener("DOMContentLoaded", () => {
     manifest.rel = "manifest";
     document.head.appendChild(manifest);
   }
-  manifest.href = depth + "manifest.json";
+  manifest.href = siteRoot + "manifest.json";
 
   const headerEl = document.getElementById("site-header");
   if (headerEl) {
     headerEl.innerHTML = `
       <div class="nav-wrap">
         <nav class="nav-group-left">
-          <a href="${depth}index.html" class="nav-item">Tüm Araçlar</a>
-          <a href="${depth}araclar/gorsel/kb-kucultucu.html" class="nav-item">KB Küçült</a>
-          <a href="${depth}araclar/pdf/kimlik-pdf.html" class="nav-item">Kimlik PDF</a>
+          <a href="${siteRoot}index.html" class="nav-item">Tüm Araçlar</a>
+          <a href="${siteRoot}araclar/gorsel/kb-kucultucu.html" class="nav-item">KB Küçült</a>
+          <a href="${siteRoot}araclar/pdf/kimlik-pdf.html" class="nav-item">Kimlik PDF</a>
         </nav>
 
-        <a href="${depth}index.html" class="center-logo-orb" aria-label="ŞipşakOlsun Ana Sayfa">
+        <a href="${siteRoot}index.html" class="center-logo-orb" aria-label="ŞipşakOlsun Ana Sayfa">
           <img src="${logoUrl}" alt="ŞipşakOlsun" width="56" height="56" loading="eager" decoding="async" fetchpriority="high" />
         </a>
 
         <nav class="nav-group-right">
-          <a href="${depth}araclar/hizli/qr-olusturucu.html" class="nav-item">QR Üretici</a>
-          <a href="${depth}rehber/" class="nav-item">Rehber</a>
-          <a href="${depth}hakkimizda.html" class="nav-item">Hakkımızda</a>
-          <a href="${depth}iletisim.html" class="nav-pill-btn">İletişim</a>
+          <a href="${siteRoot}araclar/hizli/qr-olusturucu.html" class="nav-item">QR Üretici</a>
+          <a href="${siteRoot}rehber/" class="nav-item">Rehber</a>
+          <a href="${siteRoot}hakkimizda.html" class="nav-item">Hakkımızda</a>
+          <a href="${siteRoot}iletisim.html" class="nav-pill-btn">İletişim</a>
         </nav>
 
         <button class="mobile-menu-btn" id="openSheetBtn" aria-label="Menü">
@@ -54,15 +56,15 @@ document.addEventListener("DOMContentLoaded", () => {
   const mobileUI = document.createElement("div");
   mobileUI.innerHTML = `
     <nav class="ios-tab-bar" aria-label="Mobil Alt Menü">
-      <a href="${depth}index.html" class="tab-bar-item active">
+      <a href="${siteRoot}index.html" class="tab-bar-item active">
         <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
         <span>Araçlar</span>
       </a>
-      <a href="${depth}araclar/gorsel/kb-kucultucu.html" class="tab-bar-item">
+      <a href="${siteRoot}araclar/gorsel/kb-kucultucu.html" class="tab-bar-item">
         <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg>
         <span>KB Küçült</span>
       </a>
-      <a href="${depth}araclar/pdf/kimlik-pdf.html" class="tab-bar-item">
+      <a href="${siteRoot}araclar/pdf/kimlik-pdf.html" class="tab-bar-item">
         <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h2M15 12h2M7 16h10"/></svg>
         <span>Kimlik PDF</span>
       </a>
@@ -77,15 +79,15 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="sheet-handle"></div>
       <div class="sheet-title">Hızlı Geçiş & Kurumsal</div>
       <div class="sheet-list">
-        <a href="${depth}index.html" class="sheet-link"><span>Tüm Araçlar (19)</span><span>›</span></a>
-        <a href="${depth}araclar/gorsel/format-donusturucu.html" class="sheet-link"><span>Görsel Format Dönüştürücü</span><span>›</span></a>
-        <a href="${depth}araclar/hizli/qr-olusturucu.html" class="sheet-link"><span>Anında QR Kod Üretici</span><span>›</span></a>
-        <a href="${depth}araclar/hizli/iban-dogrula.html" class="sheet-link"><span>IBAN Doğrulama & Banka Bulucu</span><span>›</span></a>
-        <a href="${depth}rehber/" class="sheet-link"><span>Rehber</span><span>›</span></a>
-        <a href="${depth}hakkimizda.html" class="sheet-link"><span>Hakkımızda</span><span>›</span></a>
-        <a href="${depth}gizlilik.html" class="sheet-link"><span>Gizlilik Politikası</span><span>›</span></a>
-        <a href="${depth}kullanim-sartlari.html" class="sheet-link"><span>Kullanım Şartları</span><span>›</span></a>
-        <a href="${depth}iletisim.html" class="sheet-link"><span>İletişim</span><span>›</span></a>
+        <a href="${siteRoot}index.html" class="sheet-link"><span>Tüm Araçlar (19)</span><span>›</span></a>
+        <a href="${siteRoot}araclar/gorsel/format-donusturucu.html" class="sheet-link"><span>Görsel Format Dönüştürücü</span><span>›</span></a>
+        <a href="${siteRoot}araclar/hizli/qr-olusturucu.html" class="sheet-link"><span>Anında QR Kod Üretici</span><span>›</span></a>
+        <a href="${siteRoot}araclar/hizli/iban-dogrula.html" class="sheet-link"><span>IBAN Doğrulama & Banka Bulucu</span><span>›</span></a>
+        <a href="${siteRoot}rehber/" class="sheet-link"><span>Rehber</span><span>›</span></a>
+        <a href="${siteRoot}hakkimizda.html" class="sheet-link"><span>Hakkımızda</span><span>›</span></a>
+        <a href="${siteRoot}gizlilik.html" class="sheet-link"><span>Gizlilik Politikası</span><span>›</span></a>
+        <a href="${siteRoot}kullanim-sartlari.html" class="sheet-link"><span>Kullanım Şartları</span><span>›</span></a>
+        <a href="${siteRoot}iletisim.html" class="sheet-link"><span>İletişim</span><span>›</span></a>
       </div>
     </aside>
   `;
@@ -121,11 +123,11 @@ document.addEventListener("DOMContentLoaded", () => {
           <span>© 2026 ŞipşakOlsun (sipsakolsun.com.tr) — İstemci taraflı güvenli dosya işleme altyapısı.</span>
         </div>
         <div class="footer-links">
-          <a href="${depth}hakkimizda.html">Hakkımızda</a>
-          <a href="${depth}gizlilik.html">Gizlilik Politikası</a>
-          <a href="${depth}kullanim-sartlari.html">Kullanım Şartları</a>
-          <a href="${depth}rehber/">Rehber</a>
-          <a href="${depth}iletisim.html">İletişim</a>
+          <a href="${siteRoot}hakkimizda.html">Hakkımızda</a>
+          <a href="${siteRoot}gizlilik.html">Gizlilik Politikası</a>
+          <a href="${siteRoot}kullanim-sartlari.html">Kullanım Şartları</a>
+          <a href="${siteRoot}rehber/">Rehber</a>
+          <a href="${siteRoot}iletisim.html">İletişim</a>
         </div>
       </div>
     `;
