@@ -1,6 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const path = window.location.pathname;
   const depth = path.includes("/araclar/") ? "../../" : path.includes("/rehber/") ? "../" : "./";
+  const logoUrl = depth + "assets/img/logo-fast.jpg";
 
   let favicon = document.querySelector("link[rel~='icon']");
   if (!favicon) {
@@ -8,7 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
     favicon.rel = "icon";
     document.head.appendChild(favicon);
   }
-  favicon.href = depth + "assets/img/logo-fast.jpg";
+  favicon.href = logoUrl;
 
   let manifest = document.querySelector("link[rel='manifest']");
   if (!manifest) {
@@ -29,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </nav>
 
         <a href="${depth}index.html" class="center-logo-orb" aria-label="ŞipşakOlsun Ana Sayfa">
-          <img src="${depth}assets/img/logo-fast.jpg" alt="ŞipşakOlsun" loading="lazy" decoding="async" fetchpriority="low" />
+          <img src="${logoUrl}" alt="ŞipşakOlsun" width="56" height="56" loading="eager" decoding="async" fetchpriority="high" />
         </a>
 
         <nav class="nav-group-right">
@@ -116,7 +117,7 @@ document.addEventListener("DOMContentLoaded", () => {
     footerEl.innerHTML = `
       <div class="footer-wrap">
         <div class="footer-brand">
-          <img src="${depth}assets/img/logo-fast.jpg" alt="ŞipşakOlsun" loading="lazy" decoding="async" />
+          <img src="${logoUrl}" alt="ŞipşakOlsun" width="34" height="34" loading="eager" decoding="async" />
           <span>© 2026 ŞipşakOlsun (sipsakolsun.com.tr) — İstemci taraflı güvenli dosya işleme altyapısı.</span>
         </div>
         <div class="footer-links">
@@ -130,10 +131,4 @@ document.addEventListener("DOMContentLoaded", () => {
     `;
   }
 
-  if (window.location.pathname.includes("/araclar/")) {
-    const guideScript = document.createElement("script");
-    guideScript.src = depth + "assets/js/tool-guides.js";
-    guideScript.async = true;
-    document.body.appendChild(guideScript);
-  }
 });

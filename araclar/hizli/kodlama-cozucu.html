@@ -11,8 +11,87 @@
   <link rel="stylesheet" href="../../assets/css/main.css?v=20261219-3" /><link rel="stylesheet" href="../../assets/css/tools.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Base64 URL JWT Çözücü — ŞipşakOlsun","url":"https://sipsakolsun.com.tr/araclar/hizli/kodlama-cozucu.html","applicationCategory":"DeveloperApplication","operatingSystem":"Web Browser","inLanguage":"tr-TR","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"}}</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9990567255862875" crossorigin="anonymous"></script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Base64, URL ve JWT Çözücü ? ?ip?akOlsun",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web Browser",
+      "inLanguage": "tr-TR",
+      "url": "https://sipsakolsun.com.tr/araclar/hizli/kodlama-cozucu.html",
+      "description": "Base64 ve URL kodlaması, metni aktarım için farklı bir gösterime dönüştürür; şifreleme değildir. JWT ise çoğunlukla kodlanmış bir başlık ve veri bölümü taşır. Bu araç bu içerikleri okunabilir biçimde incelemeye, metni kodlamaya veya çözmeye yarar; geliştirici hata ayıklarken kodlanmış değerin yapısını daha hızlı anlayabilir.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "TRY"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Base64 çözmek veriyi şifresiz hâle mi getirir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Base64 bir kodlama biçimidir, şifreleme değildir; çözülen içerik herkes tarafından okunabilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "JWT sonucu imza kontrolü içeriyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Araç yalnızca header ve payload bölümlerini gösterir; imzayı doğrulamaz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Erişim tokenımı araca yapıştırmam güvenli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hassas tokenları paylaşmayın. İşlem yerel yapılsa da ekranınızın ve panonuzun gizliliğini koruyun."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body data-tool="kodlama-cozucu"><div class="ambient-bg" aria-hidden="true"></div><div class="site-shell"><header id="site-header"></header><main class="new-tool-page">
   <section class="new-tool-hero"><h1>Base64 / URL / JWT Çözücü</h1><p>Metinleri Base64 veya URL kodlamasıyla dönüştürün; JWT header ve payload içeriğini okunabilir JSON olarak inceleyin.</p></section><div id="newToolApp"></div>
   <article class="new-tool-copy"><h2>Nasıl Kullanılır?</h2><p>Base64, URL veya JWT sekmesini seçip metninizi girin. Uygun encode/decode işlemini çalıştırın. JWT çıktısı yalnızca okunabilirlik içindir, imza doğrulaması yapılmaz.</p><h2>Gizlilik Garantisi (%100 Tarayıcı İçi)</h2><p>Girdiğiniz metinler JavaScript ile bu cihazda çözümlenir; herhangi bir sunucuya gönderilmez.</p></article>
+
+
+<article class="tool-editorial" aria-labelledby="tool-guide-heading">
+  <h2 id="tool-guide-heading">Base64, URL ve JWT Çözücü ne işe yarar?</h2>
+  <p>Base64 ve URL kodlaması, metni aktarım için farklı bir gösterime dönüştürür; şifreleme değildir. JWT ise çoğunlukla kodlanmış bir başlık ve veri bölümü taşır. Bu araç bu içerikleri okunabilir biçimde incelemeye, metni kodlamaya veya çözmeye yarar; geliştirici hata ayıklarken kodlanmış değerin yapısını daha hızlı anlayabilir.</p>
+  <p>JWT payload&#x27;ı çoğu zaman yalnızca Base64URL ile kodlanmıştır, gizli tutulmuş değildir. Token içine hassas bilgi koymayın ve gerçek erişim tokenlarını herkese açık çözücülere yapıştırmayın. Buradaki görüntüleme imzayı doğrulamaz, tokenın geçerli olduğunu veya güvenilir bir sunucudan geldiğini kanıtlamaz. Üretim ortamında güvenlik doğrulaması ayrı ve güvenilir sunucu tarafı kodla yapılmalıdır.</p>
+  <h2>Nasıl kullanılır?</h2>
+  <ol>
+    <li>Base64, URL veya JWT işlemi için ilgili sekmeyi seçin.</li>
+    <li>İncelenecek metni girin ve çözme/kodlama düğmesini kullanın.</li>
+    <li>Çıktıyı okuyun; JWT için imza doğrulaması yapılmadığını unutmayın.</li>
+  </ol>
+  <h2>Gizlilik ve güvenlik</h2>
+  <p>Bu araç işlemi cihazınızın tarayıcısında (client-side) gerçekleştirir. Seçtiğiniz dosya veya girdiğiniz veri işlem için ŞipşakOlsun sunucusuna yüklenmez. İşlem sırasında sayfa belleğinde kullanılan verileri indirdiğiniz çıktı dışında saklamayız; hassas belgelerde yine de kendi cihazınızın güvenliğini gözetin.</p>
+  <h2>Sıkça sorulan sorular</h2>
+  <details>
+    <summary>Base64 çözmek veriyi şifresiz hâle mi getirir?</summary>
+    <p>Base64 bir kodlama biçimidir, şifreleme değildir; çözülen içerik herkes tarafından okunabilir.</p>
+  </details>
+  <details>
+    <summary>JWT sonucu imza kontrolü içeriyor mu?</summary>
+    <p>Hayır. Araç yalnızca header ve payload bölümlerini gösterir; imzayı doğrulamaz.</p>
+  </details>
+  <details>
+    <summary>Erişim tokenımı araca yapıştırmam güvenli mi?</summary>
+    <p>Hassas tokenları paylaşmayın. İşlem yerel yapılsa da ekranınızın ve panonuzun gizliliğini koruyun.</p>
+  </details>
+</article>
 </main><footer id="site-footer"></footer></div><script defer src="../../assets/js/app.js?v=20261219-3"></script><script defer src="../../assets/js/tools/new-tools.js"></script></body></html>
