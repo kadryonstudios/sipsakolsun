@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
   <title>Gelişmiş Şifre Oluşturucu — Kriptografik Parola & PIN Üretici | ŞipşakOlsun</title>
-  <meta name="description" content="Kriptografik rastgelelik (Web Crypto API) ile kırılması imkansız şifreler, akılda kalıcı parola cümleleri, PIN kodları ve API anahtarları oluşturun. Kayıt tutulmaz." />
+  <meta name="description" content="Web Crypto API ile tarayıcınızda güçlü rastgele parolalar, parola cümleleri ve PIN kodları oluşturun. Parolalar sunucuya gönderilmez veya kaydedilmez." />
   <meta name="keywords" content="şifre oluşturucu, güçlü şifre üretici, rastgele parola oluşturma, güvenli şifre yapma, pin oluşturucu, parola güç testi" />
   <meta name="author" content="ŞipşakOlsun" />
   <meta name="publisher" content="ŞipşakOlsun" />
@@ -29,7 +29,7 @@
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:url" content="https://sipsakolsun.com.tr/araclar/hizli/sifre-olusturucu.html" />
   <meta property="og:title" content="Gelişmiş Şifre Oluşturucu — Kriptografik Parola Üretici | ŞipşakOlsun" />
-  <meta property="og:description" content="Kriptografik rastgelelik ile kırılması imkansız şifreler ve parola cümleleri üretin. Cihazınızdan dışarı veri çıkmaz." />
+  <meta property="og:description" content="Web Crypto API ile tarayıcınızda güçlü rastgele parolalar ve parola cümleleri üretin." />
   <meta property="og:image" content="https://sipsakolsun.com.tr/assets/img/logo2.jpg" />
   <meta property="og:image:width" content="1920" />
   <meta property="og:image:height" content="1080" />
@@ -602,7 +602,7 @@
       <div>
         <h1>Gelişmiş Şifre Oluşturucu</h1>
         <p>
-          Tarayıcınızın kriptografik rastgelelik motoru (Web Crypto API) ile kırılması imkansız parolalar, akılda kalıcı Türkçe kelime cümleleri, PIN kodları ve geliştirici API anahtarları üretin.
+          Tarayıcınızın Web Crypto API desteğiyle güçlü rastgele parolalar, parola cümleleri, PIN kodları ve geliştirici anahtarları üretin. Her hesap için farklı parola seçip güvenli biçimde saklayın.
         </p>
       </div>
       <div class="privacy-badge-pill">
@@ -627,10 +627,10 @@
           <div class="strength-bar-fill" id="strengthBarFill"></div>
         </div>
         <div class="strength-metrics-row">
-          <span class="strength-label-badge" id="strengthLabelText">Çok Güçlü (Kırılması İmkansız)</span>
+          <span class="strength-label-badge" id="strengthLabelText">Çok Güçlü (tahmini)</span>
           <div class="entropy-chips">
             <span class="entropy-chip" id="entropyBitsChip">Entropi: 0 bit</span>
-            <span class="entropy-chip" id="crackTimeChip">Tahmini Kırılma: —</span>
+            <span class="entropy-chip" id="crackTimeChip">Sabit hız varsayımıyla: —</span>
           </div>
         </div>
       </div>
@@ -784,7 +784,7 @@
     <article class="seo-info-card">
       <h2>Neden Kriptografik Şifre Oluşturucu Kullanmalısınız?</h2>
       <p>
-        İnsan zihniyle oluşturulan şifrelerde genellikle doğum yılları, klavye dizilimleri veya tahmin edilebilir kelimeler yer alır. ŞipşakOlsun Şifre Oluşturucu ise tarayıcınızın yerleşik <strong>Web Crypto API (`crypto.getRandomValues`)</strong> donanım entropisini kullanarak tamamen öngörülemez karakter dizileri oluşturur.
+        İnsan zihniyle oluşturulan şifrelerde genellikle doğum yılları, klavye dizilimleri veya tahmin edilebilir kelimeler yer alır. ŞipşakOlsun Şifre Oluşturucu ise tarayıcınızın yerleşik <strong>Web Crypto API (`crypto.getRandomValues`)</strong> özelliğiyle rastgele karakter dizileri oluşturur. Güvenlik, parolanın uzunluğu, benzersiz kullanımı ve güvenli saklanması gibi etkenlere de bağlıdır.
       </p>
       <p>
         Üretilen hiçbir şifre internet üzerinden herhangi bir sunucuya gönderilmez, veritabanına kaydedilmez ve tarayıcı geçmişinde saklanmaz; sekme kapatıldığı anda bellekten tamamen silinir.

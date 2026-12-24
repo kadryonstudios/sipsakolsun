@@ -169,7 +169,7 @@ const PasswordGenTool = (() => {
     const crackEl = document.getElementById('crackTimeChip');
 
     bitsEl.textContent = `Entropi: ${entropy} bit`;
-    crackEl.textContent = `Tahmini Kırılma: ${formatCrackDuration(entropy)}`;
+    crackEl.textContent = `Sabit hız varsayımıyla: ${formatCrackDuration(entropy)}`;
 
     if (entropy < 40) {
       fillEl.style.width = '25%';
@@ -190,7 +190,7 @@ const PasswordGenTool = (() => {
       fillEl.style.width = '100%';
       fillEl.style.background = '#16a34a';
       labelEl.style.color = '#15803d';
-      labelEl.textContent = 'Çok Güçlü (Kırılması İmkansız)';
+      labelEl.textContent = 'Çok Güçlü (tahmini)';
     }
   }
 

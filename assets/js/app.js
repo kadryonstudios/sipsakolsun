@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const depth = window.location.pathname.includes("/araclar/") ? "../../" : "./";
+  const path = window.location.pathname;
+  const depth = path.includes("/araclar/") ? "../../" : path.includes("/rehber/") ? "../" : "./";
 
   let favicon = document.querySelector("link[rel~='icon']");
   if (!favicon) {
@@ -33,6 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         <nav class="nav-group-right">
           <a href="${depth}araclar/hizli/qr-olusturucu.html" class="nav-item">QR Üretici</a>
+          <a href="${depth}rehber/" class="nav-item">Rehber</a>
           <a href="${depth}hakkimizda.html" class="nav-item">Hakkımızda</a>
           <a href="${depth}iletisim.html" class="nav-pill-btn">İletişim</a>
         </nav>
@@ -78,8 +80,10 @@ document.addEventListener("DOMContentLoaded", () => {
         <a href="${depth}araclar/gorsel/format-donusturucu.html" class="sheet-link"><span>Görsel Format Dönüştürücü</span><span>›</span></a>
         <a href="${depth}araclar/hizli/qr-olusturucu.html" class="sheet-link"><span>Anında QR Kod Üretici</span><span>›</span></a>
         <a href="${depth}araclar/hizli/iban-dogrula.html" class="sheet-link"><span>IBAN Doğrulama & Banka Bulucu</span><span>›</span></a>
+        <a href="${depth}rehber/" class="sheet-link"><span>Rehber</span><span>›</span></a>
         <a href="${depth}hakkimizda.html" class="sheet-link"><span>Hakkımızda</span><span>›</span></a>
         <a href="${depth}gizlilik.html" class="sheet-link"><span>Gizlilik Politikası</span><span>›</span></a>
+        <a href="${depth}kullanim-sartlari.html" class="sheet-link"><span>Kullanım Şartları</span><span>›</span></a>
         <a href="${depth}iletisim.html" class="sheet-link"><span>İletişim</span><span>›</span></a>
       </div>
     </aside>
@@ -118,9 +122,18 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="footer-links">
           <a href="${depth}hakkimizda.html">Hakkımızda</a>
           <a href="${depth}gizlilik.html">Gizlilik Politikası</a>
+          <a href="${depth}kullanim-sartlari.html">Kullanım Şartları</a>
+          <a href="${depth}rehber/">Rehber</a>
           <a href="${depth}iletisim.html">İletişim</a>
         </div>
       </div>
     `;
+  }
+
+  if (window.location.pathname.includes("/araclar/")) {
+    const guideScript = document.createElement("script");
+    guideScript.src = depth + "assets/js/tool-guides.js";
+    guideScript.async = true;
+    document.body.appendChild(guideScript);
   }
 });

@@ -838,6 +838,36 @@ footer {
   display: none;
 }
 
+.tool-editorial {
+  max-width: 1160px;
+  margin: 22px auto 0;
+  padding: 30px;
+  background: var(--bg-card);
+  border: 0.5px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.tool-editorial h2 {
+  margin: 24px 0 10px;
+  font-size: 1.2rem;
+}
+
+.tool-editorial h2:first-child { margin-top: 0; }
+.tool-editorial p,
+.tool-editorial li {
+  color: var(--fg-secondary);
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+.tool-editorial ol { padding-left: 22px; }
+.tool-editorial details {
+  padding: 14px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+.tool-editorial summary { font-weight: 650; cursor: pointer; }
+.tool-editorial details p { margin: 8px 0 0; }
+
 @media (max-width: 900px) {
   .hero-bento {
     grid-template-columns: 1fr;
